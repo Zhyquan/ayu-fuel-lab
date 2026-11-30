@@ -4,9 +4,9 @@
   "probabilityType": "AI_SUBJECTIVE_ESTIMATE",
   "forecastHorizonDays": 7,
   "provider": "QWEN",
-  "generatedAt": "2026-11-29T07:44:22.818Z",
-  "validUntil": "2026-11-30T07:44:22.818Z",
-  "evidenceHash": "0bd10f8eefc66b040124530e39cac2e3523a061cee0eea092f20994bfa315df7",
+  "generatedAt": "2026-11-30T08:45:33.270Z",
+  "validUntil": "2026-12-01T08:45:33.270Z",
+  "evidenceHash": "d0965574ff3f3dcae0cc8260760607470cef81e88fd7e942fd5ba8f3328c93f8",
   "probabilities": {
     "DOWN": 35,
     "FLAT": 40,
@@ -23,6 +23,10 @@
     {
       "evidenceId": "market-diesel",
       "text": "纽约港低硫柴油最新日度报价上涨"
+    },
+    {
+      "evidenceId": "eia-production",
+      "text": "美国馏分油产量减少"
     }
   ],
   "signalAssessments": [
@@ -36,13 +40,13 @@
       "evidenceId": "market-brent",
       "impact": "UP",
       "kind": "FACT",
-      "strength": "MEDIUM"
+      "strength": "HIGH"
     },
     {
       "evidenceId": "market-diesel",
       "impact": "UP",
       "kind": "FACT",
-      "strength": "HIGH"
+      "strength": "LOW"
     },
     {
       "evidenceId": "eia-stocks",
@@ -67,7 +71,50 @@
   "forecastContract": "CORE_FORECAST_V1",
   "newsAssessmentContract": "NEWS_ASSESSMENT_V2",
   "promptVersion": "qwen-forecast-core-v1-integer-1pct-direction-pools-v2-event-safe-v1",
-  "inputPackHash": "bc33b7e876f0c3c89b6ff12b98215f468e5c3e99eb62110597ab95fdf89076f3",
+  "inputPackHash": "d9a3cf0ecb9480cbb019e67f5b27c9cc68a08dccc4e5b11013391af136dc290d",
   "coverageMode": "NORMAL",
-  "newsAssessments": []
+  "newsAssessments": [
+    {
+      "evidenceId": "br-40451277:s1-3544e9faa96e",
+      "impact": "DOWN",
+      "kind": "FACT",
+      "title": "棕榈油因能源市场走弱下跌",
+      "summary": "马来西亚棕榈油期货周一下跌，受能源市场走弱及供应充足前景拖累。",
+      "strength": "LOW",
+      "documentId": "br-40451277",
+      "segmentId": "s1-3544e9faa96e",
+      "sourceUrl": "https://www.brecorder.com/news/40451277/palm-oil-slips-as-weaker-crude-ample-supplies-outweigh-soyoil-support",
+      "publisher": "Business Recorder",
+      "originalSource": "Reuters",
+      "publishedAt": "2026-11-30T06:20:05.000Z"
+    },
+    {
+      "evidenceId": "br-40451259:s1-4381eca4eb7b",
+      "impact": "DOWN",
+      "kind": "FACT",
+      "title": "油价创五个月来首次月度下跌",
+      "summary": "尽管中东出口持续，但袭击导致供应担忧缓解，油价周一下滑并迈向月度下跌。",
+      "strength": "MEDIUM",
+      "documentId": "br-40451259",
+      "segmentId": "s1-4381eca4eb7b",
+      "sourceUrl": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
+      "publisher": "Business Recorder",
+      "originalSource": "Reuters",
+      "publishedAt": "2026-11-30T02:48:13.000Z"
+    },
+    {
+      "evidenceId": "br-40451211:s1-cc002d95be2c",
+      "impact": "UP",
+      "kind": "FACT",
+      "title": "布伦特原油结束三周连跌",
+      "summary": "霍尔木兹海峡油轮遇袭引发供应担忧，布伦特原油周五虽微跌但实现十一月首个周涨幅。",
+      "strength": "MEDIUM",
+      "documentId": "br-40451211",
+      "segmentId": "s1-cc002d95be2c",
+      "sourceUrl": "https://www.brecorder.com/news/40451211/oil-notches-first-weekly-gain-in-november-on-supply-fears",
+      "publisher": "Business Recorder",
+      "originalSource": "Reuters",
+      "publishedAt": "2026-11-28T21:20:53.000Z"
+    }
+  ]
 }
