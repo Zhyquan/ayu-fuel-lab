@@ -4,13 +4,13 @@
     "gate": "PASS",
     "status": "READY",
     "dataValidity": "VALID",
-    "coverageMode": "LIMITED",
+    "coverageMode": "NORMAL",
     "errors": [],
     "signalCount": 6,
-    "newsDocumentCount": 0,
-    "independentSourceCount": 1,
+    "newsDocumentCount": 6,
+    "independentSourceCount": 2,
     "independentEventCount": 2,
-    "checkedAt": "2026-12-07T08:38:36.773Z",
+    "checkedAt": "2026-12-08T11:02:07.075Z",
     "newsExclusions": []
   },
   "evidencePack": {
@@ -23,7 +23,7 @@
         "releaseDate": "2026-12-02",
         "periodEndDate": "2026-11-27",
         "previousPeriodEndDate": "2026-11-20",
-        "authorityCheckedAt": "2026-12-07T08:38:36.773Z"
+        "authorityCheckedAt": "2026-12-08T11:02:07.075Z"
       },
       "diagnostics": [
         {
@@ -37,25 +37,25 @@
       ]
     },
     "inputContractVersion": "NEWS_MATERIAL_V1",
-    "generatedAt": "2026-12-07T08:38:36.773Z",
+    "generatedAt": "2026-12-08T11:02:07.075Z",
     "forecastHorizonDays": 7,
     "runType": "CURRENT_REAL_WORLD_RUN",
     "signals": [
       {
         "id": "market-wti",
         "category": "CRUDE",
-        "eventKey": "daily-spot-2026-12-03",
+        "eventKey": "daily-spot-2026-12-04",
         "measurementKey": "WTI",
-        "headline": "WTI最新日度报价回落",
-        "fact": "2026-12-03 收盘：WTI 84.71 USD/barrel，日变化 -3.1%。",
-        "displayText": "WTI最新日度报价回落",
-        "impact": "DOWN",
+        "headline": "WTI最新日度报价上涨",
+        "fact": "2026-12-04 收盘：WTI 85.15 USD/barrel，日变化 0.5%。",
+        "displayText": "WTI最新日度报价上涨",
+        "impact": "UP",
         "importance": "MEDIUM",
         "kind": "FACT",
-        "eventDate": "2026-12-03",
-        "publishedAt": "2026-12-04T00:00:00.000Z",
+        "eventDate": "2026-12-04",
+        "publishedAt": "2026-12-07T00:00:00.000Z",
         "publishedAtPrecision": "DATE_ONLY",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "sourceName": "EIA Daily Prices / Refinitiv",
         "sourceOrganization": "EIA",
         "sourceUrl": "https://www.eia.gov/todayinenergy/prices.php",
@@ -64,27 +64,27 @@
         "freshness": "MARKET_PRICE",
         "observation": {
           "name": "WTI",
-          "price": 84.71,
+          "price": 85.15,
           "unit": "USD/barrel",
-          "change1dPercent": -3.1
+          "change1dPercent": 0.5
         },
         "provenanceNote": "EIA publishes Refinitiv spot observations with permission; not a futures quote. The page gives a publication date, not an exact time; 00:00Z is a date anchor only."
       },
       {
         "id": "market-brent",
         "category": "CRUDE",
-        "eventKey": "daily-spot-2026-12-03",
+        "eventKey": "daily-spot-2026-12-04",
         "measurementKey": "Brent",
         "headline": "Brent最新日度报价回落",
-        "fact": "2026-12-03 收盘：Brent 99.52 USD/barrel，日变化 -2.2%。",
+        "fact": "2026-12-04 收盘：Brent 96.89 USD/barrel，日变化 -2.6%。",
         "displayText": "Brent最新日度报价回落",
         "impact": "DOWN",
         "importance": "MEDIUM",
         "kind": "FACT",
-        "eventDate": "2026-12-03",
-        "publishedAt": "2026-12-04T00:00:00.000Z",
+        "eventDate": "2026-12-04",
+        "publishedAt": "2026-12-07T00:00:00.000Z",
         "publishedAtPrecision": "DATE_ONLY",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "sourceName": "EIA Daily Prices / Refinitiv",
         "sourceOrganization": "EIA",
         "sourceUrl": "https://www.eia.gov/todayinenergy/prices.php",
@@ -93,27 +93,27 @@
         "freshness": "MARKET_PRICE",
         "observation": {
           "name": "Brent",
-          "price": 99.52,
+          "price": 96.89,
           "unit": "USD/barrel",
-          "change1dPercent": -2.2
+          "change1dPercent": -2.6
         },
         "provenanceNote": "EIA publishes Refinitiv spot observations with permission; not a futures quote. The page gives a publication date, not an exact time; 00:00Z is a date anchor only."
       },
       {
         "id": "market-diesel",
         "category": "INTERNATIONAL_DIESEL",
-        "eventKey": "daily-spot-2026-12-03",
+        "eventKey": "daily-spot-2026-12-04",
         "measurementKey": "纽约港低硫柴油",
         "headline": "纽约港低硫柴油最新日度报价回落",
-        "fact": "2026-12-03 收盘：纽约港低硫柴油 3.66 USD/gallon，日变化 -4.6%。",
+        "fact": "2026-12-04 收盘：纽约港低硫柴油 3.53 USD/gallon，日变化 -3.4%。",
         "displayText": "纽约港低硫柴油最新日度报价回落",
         "impact": "DOWN",
         "importance": "HIGH",
         "kind": "FACT",
-        "eventDate": "2026-12-03",
-        "publishedAt": "2026-12-04T00:00:00.000Z",
+        "eventDate": "2026-12-04",
+        "publishedAt": "2026-12-07T00:00:00.000Z",
         "publishedAtPrecision": "DATE_ONLY",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "sourceName": "EIA Daily Prices / Refinitiv",
         "sourceOrganization": "EIA",
         "sourceUrl": "https://www.eia.gov/todayinenergy/prices.php",
@@ -122,9 +122,9 @@
         "freshness": "MARKET_PRICE",
         "observation": {
           "name": "NY_HARBOR_LOW_SULFUR_DIESEL",
-          "price": 3.66,
+          "price": 3.53,
           "unit": "USD/gallon",
-          "change1dPercent": -4.6
+          "change1dPercent": -3.4
         },
         "provenanceNote": "EIA publishes Refinitiv spot observations with permission; not a futures quote. The page gives a publication date, not an exact time; 00:00Z is a date anchor only."
       },
@@ -141,7 +141,7 @@
         "kind": "FACT",
         "eventDate": "2026-11-27",
         "publishedAt": "2026-12-02T15:30:00.000Z",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "sourceName": "EIA Weekly Petroleum Status Report",
         "sourceOrganization": "EIA",
         "sourceUrl": "https://ir.eia.gov/wpsr/table1.csv",
@@ -158,7 +158,7 @@
           "releaseDate": "2026-12-02",
           "periodEndDate": "2026-11-27",
           "previousPeriodEndDate": "2026-11-20",
-          "authorityCheckedAt": "2026-12-07T08:38:36.773Z"
+          "authorityCheckedAt": "2026-12-08T11:02:07.075Z"
         },
         "weeklyObservation": {
           "current": 106.809,
@@ -180,7 +180,7 @@
         "kind": "FACT",
         "eventDate": "2026-11-27",
         "publishedAt": "2026-12-02T15:30:00.000Z",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "sourceName": "EIA Weekly Petroleum Status Report",
         "sourceOrganization": "EIA",
         "sourceUrl": "https://ir.eia.gov/wpsr/table2.csv",
@@ -197,7 +197,7 @@
           "releaseDate": "2026-12-02",
           "periodEndDate": "2026-11-27",
           "previousPeriodEndDate": "2026-11-20",
-          "authorityCheckedAt": "2026-12-07T08:38:36.773Z"
+          "authorityCheckedAt": "2026-12-08T11:02:07.075Z"
         },
         "weeklyObservation": {
           "current": 5527,
@@ -219,7 +219,7 @@
         "kind": "FACT",
         "eventDate": "2026-11-27",
         "publishedAt": "2026-12-02T15:30:00.000Z",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "sourceName": "EIA Weekly Petroleum Status Report",
         "sourceOrganization": "EIA",
         "sourceUrl": "https://ir.eia.gov/wpsr/table2.csv",
@@ -236,7 +236,7 @@
           "releaseDate": "2026-12-02",
           "periodEndDate": "2026-11-27",
           "previousPeriodEndDate": "2026-11-20",
-          "authorityCheckedAt": "2026-12-07T08:38:36.773Z"
+          "authorityCheckedAt": "2026-12-08T11:02:07.075Z"
         },
         "weeklyObservation": {
           "current": 17405,
@@ -250,13 +250,170 @@
         }
       }
     ],
-    "newsDocuments": [],
-    "coverageMode": "LIMITED",
+    "newsDocuments": [
+      {
+        "documentId": "br-40452589",
+        "sourceUrl": "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk",
+        "publisher": "Business Recorder",
+        "originalSource": "Reuters",
+        "authorName": "Reuters",
+        "publishedAt": "2026-12-08T06:20:26.000Z",
+        "publishedAtPrecision": "SECOND",
+        "fetchedAt": "2026-12-08T11:02:07.075Z",
+        "articleContentHash": "e6c2c97f63b574dfcdd8a9461837f2d7e60d6745b39a8d59770d8229d1bbedf1",
+        "headline": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+        "segments": [
+          {
+            "segmentId": "s1-40a0980a4ef4",
+            "text": "Separately, an LNG tanker was struck by an unknown projectile and caught fire northeast of Khasab, Oman, while transiting outbound through the strait, the United Kingdom Maritime Trade Operations agency said on Monday."
+          },
+          {
+            "segmentId": "s2-dbb741c1d9f3",
+            "text": "While Iran has so far focused on targeting tankers using the Oman lane through the Strait of Hormuz , the threat of oil flow disruptions is significantly higher if it starts striking vessels near Fujairah, as vessels idling there are part o"
+          },
+          {
+            "segmentId": "s3-e5bb16c3b843",
+            "text": "At the same time, OPEC+ will keep current crude output quotas into 2027, Russian Deputy Prime Minister Alexander Novak said over the weekend, after the group failed to resolve disagreements over a production-capacity review that will help d"
+          }
+        ]
+      },
+      {
+        "documentId": "br-40452603",
+        "sourceUrl": "https://www.brecorder.com/news/40452603/chinas-november-crude-oil-imports-surge-back-to-prewar-levels",
+        "publisher": "Business Recorder",
+        "originalSource": "Reuters",
+        "authorName": "Reuters",
+        "publishedAt": "2026-12-08T06:56:57.000Z",
+        "publishedAtPrecision": "SECOND",
+        "fetchedAt": "2026-12-08T11:02:07.075Z",
+        "articleContentHash": "8fb31a4c609b1852129e9642a11cbd0e785e6adaa25db9c3e52546de9f804bff",
+        "headline": "China's November crude oil imports surge back to prewar levels",
+        "segments": [
+          {
+            "segmentId": "s1-536344a5630c",
+            "text": "BEIJING: China’s crude oil imports rose in November to their highest daily rate since February, returning to prewar levels, according to official customs data released on Tuesday."
+          },
+          {
+            "segmentId": "s2-3eeb50d36782",
+            "text": "China, the world’s biggest oil importer, bought 50.31 million metric tons of crude oil in November, or 12.24 million barrels per day (bpd)."
+          },
+          {
+            "segmentId": "s3-9401d34f402a",
+            "text": "Data also showed that China’s natural gas imports, including pipeline gas and liquefied natural gas, totaled 10.98 million tons in November, down 8.1% from a year earlier."
+          }
+        ]
+      },
+      {
+        "documentId": "br-40452600",
+        "sourceUrl": "https://www.brecorder.com/news/40452600/exxonmobil-to-divest-from-indonesias-cepu-oil-and-gas-block-upstream-regulator-says",
+        "publisher": "Business Recorder",
+        "originalSource": "Reuters",
+        "authorName": "Reuters",
+        "publishedAt": "2026-12-08T06:49:41.000Z",
+        "publishedAtPrecision": "SECOND",
+        "fetchedAt": "2026-12-08T11:02:07.075Z",
+        "articleContentHash": "1a266820b0dc73c077c1fc73357b3dcb68c51c76e32a5b6b403d3065ab31c41b",
+        "headline": "ExxonMobil to divest from Indonesia's Cepu oil and gas block, upstream regulator says",
+        "segments": [
+          {
+            "segmentId": "s1-592e8c9a3b6c",
+            "text": "JAKARTA: ExxonMobil will divest from Indonesia’s Cepu oil and gas block, the chief of the country’s upstream regulator, Djoko Siswanto, said on Tuesday."
+          },
+          {
+            "segmentId": "s2-7dfdd8721fb3",
+            "text": "The Cepu block, one of the largest oil-producing blocks in Indonesia’s East Java province, accounted for about a quarter of the country’s oil production last year."
+          },
+          {
+            "segmentId": "s3-29e641eafa1c",
+            "text": "Indonesia’s state energy firm Pertamina has expressed interest in taking over ExxonMobil’s participating interest in the block, Djoko added."
+          }
+        ]
+      },
+      {
+        "documentId": "br-40452583",
+        "sourceUrl": "https://www.brecorder.com/news/40452583/indian-bonds-rally-alongside-treasuries-as-oil-slips",
+        "publisher": "Business Recorder",
+        "originalSource": "Reuters",
+        "authorName": "Reuters",
+        "publishedAt": "2026-12-08T05:29:05.000Z",
+        "publishedAtPrecision": "SECOND",
+        "fetchedAt": "2026-12-08T11:02:07.075Z",
+        "articleContentHash": "cc3e1cf85396ab233fbdba49f9fafb79ffc28fdba584a61943bfe96ac5566cab",
+        "headline": "Indian bonds rally alongside Treasuries as oil slips",
+        "segments": [
+          {
+            "segmentId": "s1-045177a77445",
+            "text": "MUMBAI: Lower crude and firmer Treasuries boosted Indian government bonds early on Tuesday, sending the benchmark 10-year bond to a near two-week high and soothing nerves ahead of a pivotal Federal Reserve verdict."
+          },
+          {
+            "segmentId": "s2-8b0bed6c5b2e",
+            "text": "Oil prices fell for a fourth straight day on Tuesday as signs of improving supply outweighed concerns about shipping disruptions."
+          },
+          {
+            "segmentId": "s3-56524c2e407f",
+            "text": "Brent crude futures fell 0.3% to $89.6 a barrel, trading at its lowest since November 24."
+          }
+        ]
+      },
+      {
+        "documentId": "br-40452560",
+        "sourceUrl": "https://www.brecorder.com/news/40452560/tech-jitters-oil-and-fed-meeting-weigh-on-copper",
+        "publisher": "Business Recorder",
+        "originalSource": "Reuters",
+        "authorName": "Reuters",
+        "publishedAt": "2026-12-08T01:14:50.000Z",
+        "publishedAtPrecision": "SECOND",
+        "fetchedAt": "2026-12-08T11:02:07.075Z",
+        "articleContentHash": "a8c5c21f5359754f372a0f4690e09fe62cbec12ff69d922e9019b2202f781ae3",
+        "headline": "Tech jitters, oil and Fed meeting weigh on copper",
+        "segments": [
+          {
+            "segmentId": "s1-8705ff82fb5a",
+            "text": "LONDON: Copper prices came under pressure on Monday as concerns about the technology sector and higher oil prices eroded sentiment ahead of a meeting of the Federal Reserve, where a rate hike is expected."
+          },
+          {
+            "segmentId": "s2-74110b5e7d7f",
+            "text": "Expectations of a slowdown in AI-related investment, such as that in data centres, have undermined copper in recent weeks as have worries about global demand and economic slowdown, partly due to the headwinds created by high energy prices."
+          },
+          {
+            "segmentId": "s3-7cf45217d120",
+            "text": "The US currency has been rallying for weeks on bets that US growth and sticky inflation, also due to energy costs, will keep the Fed hawkish. This has weighed on dollar-priced metals as it makes them more expensive for holders of other curr"
+          }
+        ]
+      },
+      {
+        "documentId": "br-40452555",
+        "sourceUrl": "https://www.brecorder.com/news/40452555/oil-slips-in-choppy-session-on-mixed-supply-outlook",
+        "publisher": "Business Recorder",
+        "originalSource": "Reuters",
+        "authorName": "Reuters",
+        "publishedAt": "2026-12-08T00:24:17.000Z",
+        "publishedAtPrecision": "SECOND",
+        "fetchedAt": "2026-12-08T11:02:07.075Z",
+        "articleContentHash": "929d3fcfa7e6d3d4d9b951065c448acd66ebe013976a9a041e55cbad4c82c67c",
+        "headline": "Oil slips in choppy session on mixed supply outlook",
+        "segments": [
+          {
+            "segmentId": "s1-b2c22f969d83",
+            "text": "HOUSTON: Oil prices slipped on Monday in a choppy session on a mixed supply outlook, as attacks on tankers in the Middle East continued while the global oil market is still set to return to a surplus this quarter."
+          },
+          {
+            "segmentId": "s2-3643d2fa74e4",
+            "text": "Brent crude futures were down 50 cents, or 0.55 percent, at USD91.13 a barrel at 11:28 a.m. EST (1628 GMT). US West Texas Intermediate crude fell 73 cents, or 0.88 percent, to USD82.42 a barrel."
+          },
+          {
+            "segmentId": "s3-31470f213382",
+            "text": "Projections for Middle East oil loadings in December are now markedly lower than even a few days ago, X Analysts’ chief oil analyst Mukesh Sahdev said."
+          }
+        ]
+      }
+    ],
+    "coverageMode": "NORMAL",
     "categoryChecks": [
       {
         "category": "INTERNATIONAL_DIESEL",
         "status": "VERIFIED",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "sourceUrls": [
           "https://www.eia.gov/todayinenergy/prices.php"
         ],
@@ -265,7 +422,7 @@
       {
         "category": "CRUDE",
         "status": "VERIFIED",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "sourceUrls": [
           "https://www.eia.gov/todayinenergy/prices.php"
         ],
@@ -274,7 +431,7 @@
       {
         "category": "DISTILLATE_FUNDAMENTALS",
         "status": "VERIFIED",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "sourceUrls": [
           "https://ir.eia.gov/wpsr/psw00.json",
           "https://ir.eia.gov/wpsr/table1.csv",
@@ -285,7 +442,7 @@
       {
         "category": "OPEC_MAJOR_PRODUCERS",
         "status": "FAILED",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "sourceUrls": [
           "https://www.opec.org/press-releases.html",
           "https://www.brecorder.com/feeds/latest-news"
@@ -295,7 +452,7 @@
       {
         "category": "SUPPLY_DISRUPTION",
         "status": "NO_QUALIFIED_SIGNAL",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "sourceUrls": [
           "https://api.gdeltproject.org/api/v2/doc/doc",
           "https://www.brecorder.com/feeds/latest-news",
@@ -306,7 +463,7 @@
       {
         "category": "SHIPPING",
         "status": "NO_QUALIFIED_SIGNAL",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "sourceUrls": [
           "https://api.gdeltproject.org/api/v2/doc/doc",
           "https://www.brecorder.com/feeds/latest-news",
@@ -317,7 +474,7 @@
       {
         "category": "DEMAND_MACRO",
         "status": "NO_QUALIFIED_SIGNAL",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "sourceUrls": [
           "https://api.gdeltproject.org/api/v2/doc/doc",
           "https://www.brecorder.com/feeds/latest-news",
@@ -359,244 +516,304 @@
     "discovery": {
       "provider": "RSS_FALLBACK_WITH_NEWS_SITEMAP",
       "candidateCount": 30,
-      "articleRequests": 3,
+      "articleRequests": 6,
       "candidates": [
         {
-          "headline": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-          "url": "https://www.brecorder.com/news/40452411/another-american-aircraft-brought-down-us-f-16-jet-near-strait-of-hormuz-us-military-says",
-          "discoveredAt": "2026-12-07T08:18:51+05:00",
+          "headline": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+          "url": "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk",
+          "discoveredAt": "2026-12-08T11:20:26+05:00",
           "discoverySource": "Business Recorder news sitemap",
-          "status": "EXCLUDED",
-          "reason": "HTTP_403"
+          "status": "CONTENT_VERIFIED",
+          "documentId": "br-40452589",
+          "publisher": "Business Recorder",
+          "originalSource": "Reuters",
+          "publishedAt": "2026-12-08T06:20:26.000Z",
+          "articleContentHash": "e6c2c97f63b574dfcdd8a9461837f2d7e60d6745b39a8d59770d8229d1bbedf1",
+          "segmentIds": [
+            "s1-40a0980a4ef4",
+            "s2-dbb741c1d9f3",
+            "s3-e5bb16c3b843"
+          ],
+          "legacyRuleDisposition": "NEEDS_REVIEW_UNSUPPORTED_EVENT"
         },
         {
-          "headline": "Oil rises over $1 a barrel on supply concerns, tanker attacks",
-          "url": "https://www.brecorder.com/news/40452406/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks",
-          "discoveredAt": "2026-12-07T07:59:47+05:00",
+          "headline": "China's November crude oil imports surge back to prewar levels",
+          "url": "https://www.brecorder.com/news/40452603/chinas-november-crude-oil-imports-surge-back-to-prewar-levels",
+          "discoveredAt": "Tue, 08 Dec 2026 11:56:57 +0500",
+          "discoverySource": "Business Recorder RSS",
+          "status": "CONTENT_VERIFIED",
+          "documentId": "br-40452603",
+          "publisher": "Business Recorder",
+          "originalSource": "Reuters",
+          "publishedAt": "2026-12-08T06:56:57.000Z",
+          "articleContentHash": "8fb31a4c609b1852129e9642a11cbd0e785e6adaa25db9c3e52546de9f804bff",
+          "segmentIds": [
+            "s1-536344a5630c",
+            "s2-3eeb50d36782",
+            "s3-9401d34f402a"
+          ],
+          "legacyRuleDisposition": "NEEDS_REVIEW_UNSUPPORTED_EVENT"
+        },
+        {
+          "headline": "ExxonMobil to divest from Indonesia's Cepu oil and gas block, upstream regulator says",
+          "url": "https://www.brecorder.com/news/40452600/exxonmobil-to-divest-from-indonesias-cepu-oil-and-gas-block-upstream-regulator-says",
+          "discoveredAt": "Tue, 08 Dec 2026 11:49:41 +0500",
+          "discoverySource": "Business Recorder RSS",
+          "status": "CONTENT_VERIFIED",
+          "documentId": "br-40452600",
+          "publisher": "Business Recorder",
+          "originalSource": "Reuters",
+          "publishedAt": "2026-12-08T06:49:41.000Z",
+          "articleContentHash": "1a266820b0dc73c077c1fc73357b3dcb68c51c76e32a5b6b403d3065ab31c41b",
+          "segmentIds": [
+            "s1-592e8c9a3b6c",
+            "s2-7dfdd8721fb3",
+            "s3-29e641eafa1c"
+          ],
+          "legacyRuleDisposition": "NEEDS_REVIEW_UNSUPPORTED_EVENT"
+        },
+        {
+          "headline": "Indian bonds rally alongside Treasuries as oil slips",
+          "url": "https://www.brecorder.com/news/40452583/indian-bonds-rally-alongside-treasuries-as-oil-slips",
+          "discoveredAt": "2026-12-08T10:29:05+05:00",
           "discoverySource": "Business Recorder news sitemap",
-          "status": "EXCLUDED",
-          "reason": "HTTP_403"
+          "status": "CONTENT_VERIFIED",
+          "documentId": "br-40452583",
+          "publisher": "Business Recorder",
+          "originalSource": "Reuters",
+          "publishedAt": "2026-12-08T05:29:05.000Z",
+          "articleContentHash": "cc3e1cf85396ab233fbdba49f9fafb79ffc28fdba584a61943bfe96ac5566cab",
+          "segmentIds": [
+            "s1-045177a77445",
+            "s2-8b0bed6c5b2e",
+            "s3-56524c2e407f"
+          ],
+          "legacyRuleDisposition": "NEEDS_REVIEW_UNSUPPORTED_EVENT"
         },
         {
-          "headline": "Oil sales: A fragile recovery!",
-          "url": "https://www.brecorder.com/news/40452362/oil-sales-a-fragile-recovery",
-          "discoveredAt": "2026-12-07T04:43:27+05:00",
+          "headline": "Tech jitters, oil and Fed meeting weigh on copper",
+          "url": "https://www.brecorder.com/news/40452560/tech-jitters-oil-and-fed-meeting-weigh-on-copper",
+          "discoveredAt": "2026-12-08T06:14:50+05:00",
           "discoverySource": "Business Recorder news sitemap",
-          "status": "EXCLUDED",
-          "reason": "HTTP_403"
+          "status": "CONTENT_VERIFIED",
+          "documentId": "br-40452560",
+          "publisher": "Business Recorder",
+          "originalSource": "Reuters",
+          "publishedAt": "2026-12-08T01:14:50.000Z",
+          "articleContentHash": "a8c5c21f5359754f372a0f4690e09fe62cbec12ff69d922e9019b2202f781ae3",
+          "segmentIds": [
+            "s1-8705ff82fb5a",
+            "s2-74110b5e7d7f",
+            "s3-7cf45217d120"
+          ],
+          "legacyRuleDisposition": "NEEDS_REVIEW_UNSUPPORTED_EVENT"
         },
         {
-          "headline": "Dior presents Irish craft-inspired collection in Jonathan Anderson's return to Dublin",
-          "url": "https://www.brecorder.com/news/40452441/dior-presents-irish-craft-inspired-collection-in-jonathan-andersons-return-to-dublin",
-          "discoveredAt": "Mon, 07 Dec 2026 13:23:56 +0500",
+          "headline": "Oil slips in choppy session on mixed supply outlook",
+          "url": "https://www.brecorder.com/news/40452555/oil-slips-in-choppy-session-on-mixed-supply-outlook",
+          "discoveredAt": "2026-12-08T05:24:17+05:00",
+          "discoverySource": "Business Recorder news sitemap",
+          "status": "CONTENT_VERIFIED",
+          "documentId": "br-40452555",
+          "publisher": "Business Recorder",
+          "originalSource": "Reuters",
+          "publishedAt": "2026-12-08T00:24:17.000Z",
+          "articleContentHash": "929d3fcfa7e6d3d4d9b951065c448acd66ebe013976a9a041e55cbad4c82c67c",
+          "segmentIds": [
+            "s1-b2c22f969d83",
+            "s2-3643d2fa74e4",
+            "s3-31470f213382"
+          ],
+          "legacyRuleDisposition": "NEEDS_REVIEW_UNSUPPORTED_EVENT"
+        },
+        {
+          "headline": "Federal cabinet approves two-month extension of KP governor’s rule: sources",
+          "url": "https://www.brecorder.com/news/40452626/federal-cabinet-approves-two-month-extension-of-kp-governors-rule-sources",
+          "discoveredAt": "Tue, 08 Dec 2026 15:57:15 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Diallo vows to restore trust and transparency in FIFA presidential bid",
-          "url": "https://www.brecorder.com/news/40452440/diallo-vows-to-restore-trust-and-transparency-in-fifa-presidential-bid",
-          "discoveredAt": "Mon, 07 Dec 2026 13:18:18 +0500",
+          "headline": "China's Li to visit Britain in latest step towards improved ties",
+          "url": "https://www.brecorder.com/news/40452625/chinas-li-to-visit-britain-in-latest-step-towards-improved-ties",
+          "discoveredAt": "Tue, 08 Dec 2026 15:56:40 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Ezzalzouli strikes at the death as Betis beat Atletico 6-5 in thriller",
-          "url": "https://www.brecorder.com/news/40452439/ezzalzouli-strikes-at-the-death-as-betis-beat-atletico-6-5-in-thriller",
-          "discoveredAt": "Mon, 07 Dec 2026 13:12:53 +0500",
+          "headline": "The luxury of waking well: Celeste Hotel Grandiose unveils its new design",
+          "url": "https://www.brecorder.com/news/40452624/the-luxury-of-waking-well-celeste-hotel-grandiose-unveils-its-new-design",
+          "discoveredAt": "Tue, 08 Dec 2026 15:33:10 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Tongue ruled out of England's South Africa tour",
-          "url": "https://www.brecorder.com/news/40452438/tongue-ruled-out-of-englands-south-africa-tour",
-          "discoveredAt": "Mon, 07 Dec 2026 13:09:57 +0500",
+          "headline": "Indian shares pause ahead of Fed decision as IT, auto counter financials drop",
+          "url": "https://www.brecorder.com/news/40452623/indian-shares-pause-ahead-of-fed-decision-as-it-auto-counter-financials-drop",
+          "discoveredAt": "Tue, 08 Dec 2026 15:31:42 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Bodies of three foreigners killed in Reko Diq attack flown to Karachi",
-          "url": "https://www.brecorder.com/news/40452437/bodies-of-three-foreigners-killed-in-reko-diq-attack-flown-to-karachi",
-          "discoveredAt": "Mon, 07 Dec 2026 13:05:38 +0500",
+          "headline": "EFU Life introduces a new way to experience Takaful with Thrive",
+          "url": "https://www.brecorder.com/news/40451304/efu-life-introduces-a-new-way-to-experience-takaful-with-thrive",
+          "discoveredAt": "Tue, 08 Dec 2026 15:23:29 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Muller sends Vancouver to MLS conference final, St. Louis and",
-          "url": "https://www.brecorder.com/news/40452436/muller-sends-vancouver-to-mls-conference-final-st-louis-and",
-          "discoveredAt": "Mon, 07 Dec 2026 13:00:44 +0500",
+          "headline": "Gold price increases Rs1,200 per tola in Pakistan",
+          "url": "https://www.brecorder.com/news/40452622/gold-price-increases-rs1200-per-tola-in-pakistan",
+          "discoveredAt": "Tue, 08 Dec 2026 15:15:21 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Hollywood gears up for Golden Globe nominations",
-          "url": "https://www.brecorder.com/news/40452435/hollywood-gears-up-for-golden-globe-nominations",
-          "discoveredAt": "Mon, 07 Dec 2026 12:57:22 +0500",
+          "headline": "Indian rupee closes at one-week high on foreign inflows, exporter hedging",
+          "url": "https://www.brecorder.com/news/40452621/indian-rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging",
+          "discoveredAt": "Tue, 08 Dec 2026 15:09:37 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Australia refocus as 'Sandpapergate' hangs over New Zealand Tests",
-          "url": "https://www.brecorder.com/news/40452434/australia-refocus-as-sandpapergate-hangs-over-new-zealand-tests",
-          "discoveredAt": "Mon, 07 Dec 2026 12:52:55 +0500",
+          "headline": "Pakistan kills dozens of terrorists in strike on ‘Afghan complex linked to Reko Diq attack’",
+          "url": "https://www.brecorder.com/news/40452620/pakistan-kills-dozens-of-terrorists-in-strike-on-afghan-complex-linked-to-reko-diq-attack",
+          "discoveredAt": "Tue, 08 Dec 2026 14:57:54 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Gold price drops Rs2,600 per tola in Pakistan",
-          "url": "https://www.brecorder.com/news/40452433/gold-price-drops-rs2600-per-tola-in-pakistan",
-          "discoveredAt": "Mon, 07 Dec 2026 12:52:10 +0500",
+          "headline": "Nine killed as wedding party vehicle plunges into ravine in Lower Kohistan",
+          "url": "https://www.brecorder.com/news/40452619/nine-killed-as-wedding-party-vehicle-plunges-into-ravine-in-lower-kohistan",
+          "discoveredAt": "Tue, 08 Dec 2026 14:11:29 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Reko Diq attack won't deter investors, says Pakistan",
-          "url": "https://www.brecorder.com/news/40452432/reko-diq-attack-wont-deter-investors-says-pakistan",
-          "discoveredAt": "Mon, 07 Dec 2026 12:06:33 +0500",
+          "headline": "Doha says Iran targeted one of its LNG tankers in 'hostile act'",
+          "url": "https://www.brecorder.com/news/40452618/doha-says-iran-targeted-one-of-its-lng-tankers-in-hostile-act",
+          "discoveredAt": "Tue, 08 Dec 2026 13:09:44 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Australian shares at over three-month high on miners, gold stock gains",
-          "url": "https://www.brecorder.com/news/40452431/australian-shares-at-over-three-month-high-on-miners-gold-stock-gains",
-          "discoveredAt": "Mon, 07 Dec 2026 11:44:00 +0500",
+          "headline": "Mariah Carey wins attorneys' fees in 'All I Want for Christmas Is You' case",
+          "url": "https://www.brecorder.com/news/40452617/mariah-carey-wins-attorneys-fees-in-all-i-want-for-christmas-is-you-case",
+          "discoveredAt": "Tue, 08 Dec 2026 13:03:22 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Australian dollar slips towards one-year low as stocks fall, kiwi near 18-year trough",
-          "url": "https://www.brecorder.com/news/40452430/australian-dollar-slips-towards-one-year-low-as-stocks-fall-kiwi-near-18-year-trough",
-          "discoveredAt": "Mon, 07 Dec 2026 11:38:15 +0500",
+          "headline": "Cummins says players may have to agree to disagree over 'Sandpapergate'",
+          "url": "https://www.brecorder.com/news/40452616/cummins-says-players-may-have-to-agree-to-disagree-over-sandpapergate",
+          "discoveredAt": "Tue, 08 Dec 2026 12:58:19 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Yuan slips ahead of Fed decision, China's policy-setting meeting",
-          "url": "https://www.brecorder.com/news/40452429/yuan-slips-ahead-of-fed-decision-chinas-policy-setting-meeting",
-          "discoveredAt": "Mon, 07 Dec 2026 11:34:51 +0500",
+          "headline": "Tom Cruise plans Golden Globes return five years after his protest",
+          "url": "https://www.brecorder.com/news/40452615/tom-cruise-plans-golden-globes-return-five-years-after-his-protest",
+          "discoveredAt": "Tue, 08 Dec 2026 12:53:07 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Japanese shares broadly lower as AI concerns linger; Honda climbs",
-          "url": "https://www.brecorder.com/news/40452428/japanese-shares-broadly-lower-as-ai-concerns-linger-honda-climbs",
-          "discoveredAt": "Mon, 07 Dec 2026 11:31:43 +0500",
+          "headline": "Chinese experts installed machinery at Iranian factory run by US-sanctioned aerospace firm, sources say",
+          "url": "https://www.brecorder.com/news/40452614/chinese-experts-installed-machinery-at-iranian-factory-run-by-us-sanctioned-aerospace-firm-sources-say",
+          "discoveredAt": "Tue, 08 Dec 2026 12:25:07 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Russian strikes kill one, injure over a dozen in Ukraine",
-          "url": "https://www.brecorder.com/news/40452427/russian-strikes-kill-one-injure-over-a-dozen-in-ukraine",
-          "discoveredAt": "Mon, 07 Dec 2026 11:29:33 +0500",
+          "headline": "PM Shehbaz, his Australian counterpart discuss Reko Diq attack, security of foreign nationals",
+          "url": "https://www.brecorder.com/news/40452613/pm-shehbaz-his-australian-counterpart-discuss-reko-diq-attack-security-of-foreign-nationals",
+          "discoveredAt": "Tue, 08 Dec 2026 12:34:40 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "South Korea's Kospi rebounds amid AI volatility; Fed decision in focus",
-          "url": "https://www.brecorder.com/news/40452426/south-koreas-kospi-rebounds-amid-ai-volatility-fed-decision-in-focus",
-          "discoveredAt": "Mon, 07 Dec 2026 11:26:36 +0500",
+          "headline": "Renault India hikes vehicle prices by up to 3.5%",
+          "url": "https://www.brecorder.com/news/40452612/renault-india-hikes-vehicle-prices-by-up-to-35",
+          "discoveredAt": "Tue, 08 Dec 2026 12:17:10 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Shanghai copper firms on tight supply; tech jitters drag London contract",
-          "url": "https://www.brecorder.com/news/40452425/shanghai-copper-firms-on-tight-supply-tech-jitters-drag-london-contract",
-          "discoveredAt": "Mon, 07 Dec 2026 11:20:30 +0500",
+          "headline": "South African rand treads water as focus turns to Fed decision",
+          "url": "https://www.brecorder.com/news/40452611/south-african-rand-treads-water-as-focus-turns-to-fed-decision",
+          "discoveredAt": "Tue, 08 Dec 2026 12:14:10 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Authorities issue alert for Nipah virus in southern India",
-          "url": "https://www.brecorder.com/news/40452424/authorities-issue-alert-for-nipah-virus-in-southern-india",
-          "discoveredAt": "Mon, 07 Dec 2026 11:14:57 +0500",
+          "headline": "Australia dollar hits one-year low as market brings forward rate cuts",
+          "url": "https://www.brecorder.com/news/40452610/australia-dollar-hits-one-year-low-as-market-brings-forward-rate-cuts",
+          "discoveredAt": "Tue, 08 Dec 2026 12:06:08 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "China stocks slip as tech shares drag; Fed, CEWC in focus",
-          "url": "https://www.brecorder.com/news/40452423/china-stocks-slip-as-tech-shares-drag-fed-cewc-in-focus",
-          "discoveredAt": "Mon, 07 Dec 2026 11:08:56 +0500",
+          "headline": "Australian shares pare losses after RBA holds rates at near two-decade high",
+          "url": "https://www.brecorder.com/news/40452609/australian-shares-pare-losses-after-rba-holds-rates-at-near-two-decade-high",
+          "discoveredAt": "Tue, 08 Dec 2026 12:04:16 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Economists lift India peak rate forecasts after RBI's jumbo hike",
-          "url": "https://www.brecorder.com/news/40452422/economists-lift-india-peak-rate-forecasts-after-rbis-jumbo-hike",
-          "discoveredAt": "Mon, 07 Dec 2026 11:06:16 +0500",
+          "headline": "UN Security Council condemns Reko Diq terrorist attack",
+          "url": "https://www.brecorder.com/news/40452608/un-security-council-condemns-reko-diq-terrorist-attack",
+          "discoveredAt": "Tue, 08 Dec 2026 12:09:09 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Colgate Pakistan gets CCP nod to buy P&G's Port Qasim plant",
-          "url": "https://www.brecorder.com/news/40452421/colgate-pakistan-gets-ccp-nod-to-buy-pampgs-port-qasim-plant",
-          "discoveredAt": "Mon, 07 Dec 2026 11:04:01 +0500",
+          "headline": "South Korea shares rise on dip-buying",
+          "url": "https://www.brecorder.com/news/40452607/south-korea-shares-rise-on-dip-buying",
+          "discoveredAt": "Tue, 08 Dec 2026 12:01:58 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "India bonds steady as traders await Fed decision",
-          "url": "https://www.brecorder.com/news/40452420/india-bonds-steady-as-traders-await-fed-decision",
-          "discoveredAt": "Mon, 07 Dec 2026 11:02:51 +0500",
+          "headline": "China's yuan eases ahead of Fed decision, shrugs off record trade surplus",
+          "url": "https://www.brecorder.com/news/40452606/chinas-yuan-eases-ahead-of-fed-decision-shrugs-off-record-trade-surplus",
+          "discoveredAt": "Tue, 08 Dec 2026 12:00:07 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "Palm slips for third day on stock worries, weak exports",
-          "url": "https://www.brecorder.com/news/40452419/palm-slips-for-third-day-on-stock-worries-weak-exports",
-          "discoveredAt": "Mon, 07 Dec 2026 11:00:07 +0500",
+          "headline": "China November iron ore imports post annual declines for a third month",
+          "url": "https://www.brecorder.com/news/40452605/china-november-iron-ore-imports-post-annual-declines-for-a-third-month",
+          "discoveredAt": "Tue, 08 Dec 2026 11:58:36 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
         },
         {
-          "headline": "India's cotton imports set to hit record as El Niño slashes output",
-          "url": "https://www.brecorder.com/news/40452418/indias-cotton-imports-set-to-hit-record-as-el-nino-slashes-output",
-          "discoveredAt": "Mon, 07 Dec 2026 10:50:19 +0500",
-          "discoverySource": "Business Recorder RSS",
-          "status": "IRRELEVANT",
-          "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
-        },
-        {
-          "headline": "Pakistan’s Systems Ltd to buy 49% in Visionet spin-off",
-          "url": "https://www.brecorder.com/news/40452417/pakistans-systems-ltd-to-buy-49-in-visionet-spin-off",
-          "discoveredAt": "Mon, 07 Dec 2026 10:33:45 +0500",
-          "discoverySource": "Business Recorder RSS",
-          "status": "IRRELEVANT",
-          "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
-        },
-        {
-          "headline": "PSX: intense selling engulfs bourse, KSE-100 down nearly 5,000 points as Reko Diq attack rattles investors",
-          "url": "https://www.brecorder.com/news/40452416/psx-intense-selling-engulfs-bourse-kse-100-down-nearly-5000-points-as-reko-diq-attack-rattles-investors",
-          "discoveredAt": "Mon, 07 Dec 2026 09:51:42 +0500",
-          "discoverySource": "Business Recorder RSS",
-          "status": "IRRELEVANT",
-          "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
-        },
-        {
-          "headline": "Malaysia sends more Myanmar nationals home as rights groups question deportations",
-          "url": "https://www.brecorder.com/news/40452415/malaysia-sends-more-myanmar-nationals-home-as-rights-groups-question-deportations",
-          "discoveredAt": "Mon, 07 Dec 2026 09:02:20 +0500",
+          "headline": "Apple Pay arrives in Pakistan",
+          "url": "https://www.brecorder.com/news/40452604/apple-pay-arrives-in-pakistan",
+          "discoveredAt": "Tue, 08 Dec 2026 14:12:25 +0500",
           "discoverySource": "Business Recorder RSS",
           "status": "IRRELEVANT",
           "reason": "NO_ENERGY_RELEVANCE_IN_HEADLINE"
@@ -605,702 +822,702 @@
     },
     "exclusions": [
       {
-        "headline": "Dior presents Irish craft-inspired collection in Jonathan Anderson's return to Dublin",
-        "url": "https://www.brecorder.com/news/40452441/dior-presents-irish-craft-inspired-collection-in-jonathan-andersons-return-to-dublin",
-        "discoveredAt": "2026-12-07T13:23:56+05:00",
+        "headline": "China's November crude oil imports surge back to prewar levels",
+        "url": "https://www.brecorder.com/news/40452603/chinas-november-crude-oil-imports-surge-back-to-prewar-levels",
+        "discoveredAt": "2026-12-08T11:56:57+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Diallo vows to restore trust and transparency in FIFA presidential bid",
-        "url": "https://www.brecorder.com/news/40452440/diallo-vows-to-restore-trust-and-transparency-in-fifa-presidential-bid",
-        "discoveredAt": "2026-12-07T13:18:18+05:00",
+        "headline": "ExxonMobil to divest from Indonesia's Cepu oil and gas block, upstream regulator says",
+        "url": "https://www.brecorder.com/news/40452600/exxonmobil-to-divest-from-indonesias-cepu-oil-and-gas-block-upstream-regulator-says",
+        "discoveredAt": "2026-12-08T11:49:41+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Ezzalzouli strikes at the death as Betis beat Atletico 6-5 in thriller",
-        "url": "https://www.brecorder.com/news/40452439/ezzalzouli-strikes-at-the-death-as-betis-beat-atletico-6-5-in-thriller",
-        "discoveredAt": "2026-12-07T13:12:53+05:00",
+        "headline": "Apple Pay arrives in Pakistan",
+        "url": "https://www.brecorder.com/news/40452604/apple-pay-arrives-in-pakistan",
+        "discoveredAt": "2026-12-08T11:57:08+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Tongue ruled out of England's South Africa tour",
-        "url": "https://www.brecorder.com/news/40452438/tongue-ruled-out-of-englands-south-africa-tour",
-        "discoveredAt": "2026-12-07T13:09:57+05:00",
+        "headline": "Federal cabinet approves two-month extension of KP governor’s rule: sources",
+        "url": "https://www.brecorder.com/news/40452626/federal-cabinet-approves-two-month-extension-of-kp-governors-rule-sources",
+        "discoveredAt": "2026-12-08T15:57:15+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Bodies of three foreigners killed in Reko Diq attack flown to Karachi",
-        "url": "https://www.brecorder.com/news/40452437/bodies-of-three-foreigners-killed-in-reko-diq-attack-flown-to-karachi",
-        "discoveredAt": "2026-12-07T13:05:38+05:00",
+        "headline": "China's Li to visit Britain in latest step towards improved ties",
+        "url": "https://www.brecorder.com/news/40452625/chinas-li-to-visit-britain-in-latest-step-towards-improved-ties",
+        "discoveredAt": "2026-12-08T15:56:40+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Muller sends Vancouver to MLS conference final, St. Louis and",
-        "url": "https://www.brecorder.com/news/40452436/muller-sends-vancouver-to-mls-conference-final-st-louis-and",
-        "discoveredAt": "2026-12-07T13:00:44+05:00",
+        "headline": "The luxury of waking well: Celeste Hotel Grandiose unveils its new design",
+        "url": "https://www.brecorder.com/news/40452624/the-luxury-of-waking-well-celeste-hotel-grandiose-unveils-its-new-design",
+        "discoveredAt": "2026-12-08T15:33:10+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Hollywood gears up for Golden Globe nominations",
-        "url": "https://www.brecorder.com/news/40452435/hollywood-gears-up-for-golden-globe-nominations",
-        "discoveredAt": "2026-12-07T12:57:22+05:00",
+        "headline": "Indian shares pause ahead of Fed decision as IT, auto counter financials drop",
+        "url": "https://www.brecorder.com/news/40452623/indian-shares-pause-ahead-of-fed-decision-as-it-auto-counter-financials-drop",
+        "discoveredAt": "2026-12-08T15:31:42+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Australia refocus as 'Sandpapergate' hangs over New Zealand Tests",
-        "url": "https://www.brecorder.com/news/40452434/australia-refocus-as-sandpapergate-hangs-over-new-zealand-tests",
-        "discoveredAt": "2026-12-07T12:52:55+05:00",
+        "headline": "EFU Life introduces a new way to experience Takaful with Thrive",
+        "url": "https://www.brecorder.com/news/40451304/efu-life-introduces-a-new-way-to-experience-takaful-with-thrive",
+        "discoveredAt": "2026-12-08T15:23:29+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Gold price drops Rs2,600 per tola in Pakistan",
-        "url": "https://www.brecorder.com/news/40452433/gold-price-drops-rs2600-per-tola-in-pakistan",
-        "discoveredAt": "2026-12-07T12:52:10+05:00",
+        "headline": "Gold price increases Rs1,200 per tola in Pakistan",
+        "url": "https://www.brecorder.com/news/40452622/gold-price-increases-rs1200-per-tola-in-pakistan",
+        "discoveredAt": "2026-12-08T15:15:21+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Reko Diq attack won't deter investors, says Pakistan",
-        "url": "https://www.brecorder.com/news/40452432/reko-diq-attack-wont-deter-investors-says-pakistan",
-        "discoveredAt": "2026-12-07T12:06:33+05:00",
+        "headline": "Indian rupee closes at one-week high on foreign inflows, exporter hedging",
+        "url": "https://www.brecorder.com/news/40452621/indian-rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging",
+        "discoveredAt": "2026-12-08T15:09:37+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Australian shares at over three-month high on miners, gold stock gains",
-        "url": "https://www.brecorder.com/news/40452431/australian-shares-at-over-three-month-high-on-miners-gold-stock-gains",
-        "discoveredAt": "2026-12-07T11:44:00+05:00",
+        "headline": "Pakistan kills dozens of terrorists in strike on ‘Afghan complex linked to Reko Diq attack’",
+        "url": "https://www.brecorder.com/news/40452620/pakistan-kills-dozens-of-terrorists-in-strike-on-afghan-complex-linked-to-reko-diq-attack",
+        "discoveredAt": "2026-12-08T14:43:28+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Australian dollar slips towards one-year low as stocks fall, kiwi near 18-year trough",
-        "url": "https://www.brecorder.com/news/40452430/australian-dollar-slips-towards-one-year-low-as-stocks-fall-kiwi-near-18-year-trough",
-        "discoveredAt": "2026-12-07T11:38:15+05:00",
+        "headline": "Nine killed as wedding party vehicle plunges into ravine in Lower Kohistan",
+        "url": "https://www.brecorder.com/news/40452619/nine-killed-as-wedding-party-vehicle-plunges-into-ravine-in-lower-kohistan",
+        "discoveredAt": "2026-12-08T14:11:29+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Yuan slips ahead of Fed decision, China's policy-setting meeting",
-        "url": "https://www.brecorder.com/news/40452429/yuan-slips-ahead-of-fed-decision-chinas-policy-setting-meeting",
-        "discoveredAt": "2026-12-07T11:34:51+05:00",
+        "headline": "Doha says Iran targeted one of its LNG tankers in 'hostile act'",
+        "url": "https://www.brecorder.com/news/40452618/doha-says-iran-targeted-one-of-its-lng-tankers-in-hostile-act",
+        "discoveredAt": "2026-12-08T13:09:44+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Japanese shares broadly lower as AI concerns linger; Honda climbs",
-        "url": "https://www.brecorder.com/news/40452428/japanese-shares-broadly-lower-as-ai-concerns-linger-honda-climbs",
-        "discoveredAt": "2026-12-07T11:31:43+05:00",
+        "headline": "Mariah Carey wins attorneys' fees in 'All I Want for Christmas Is You' case",
+        "url": "https://www.brecorder.com/news/40452617/mariah-carey-wins-attorneys-fees-in-all-i-want-for-christmas-is-you-case",
+        "discoveredAt": "2026-12-08T13:03:22+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Russian strikes kill one, injure over a dozen in Ukraine",
-        "url": "https://www.brecorder.com/news/40452427/russian-strikes-kill-one-injure-over-a-dozen-in-ukraine",
-        "discoveredAt": "2026-12-07T11:29:33+05:00",
+        "headline": "Cummins says players may have to agree to disagree over 'Sandpapergate'",
+        "url": "https://www.brecorder.com/news/40452616/cummins-says-players-may-have-to-agree-to-disagree-over-sandpapergate",
+        "discoveredAt": "2026-12-08T12:58:19+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "South Korea's Kospi rebounds amid AI volatility; Fed decision in focus",
-        "url": "https://www.brecorder.com/news/40452426/south-koreas-kospi-rebounds-amid-ai-volatility-fed-decision-in-focus",
-        "discoveredAt": "2026-12-07T11:26:36+05:00",
+        "headline": "Tom Cruise plans Golden Globes return five years after his protest",
+        "url": "https://www.brecorder.com/news/40452615/tom-cruise-plans-golden-globes-return-five-years-after-his-protest",
+        "discoveredAt": "2026-12-08T12:53:07+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Shanghai copper firms on tight supply; tech jitters drag London contract",
-        "url": "https://www.brecorder.com/news/40452425/shanghai-copper-firms-on-tight-supply-tech-jitters-drag-london-contract",
-        "discoveredAt": "2026-12-07T11:20:30+05:00",
+        "headline": "PM Shehbaz, his Australian counterpart discuss Reko Diq attack, security of foreign nationals",
+        "url": "https://www.brecorder.com/news/40452613/pm-shehbaz-his-australian-counterpart-discuss-reko-diq-attack-security-of-foreign-nationals",
+        "discoveredAt": "2026-12-08T12:24:44+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Authorities issue alert for Nipah virus in southern India",
-        "url": "https://www.brecorder.com/news/40452424/authorities-issue-alert-for-nipah-virus-in-southern-india",
-        "discoveredAt": "2026-12-07T11:14:57+05:00",
+        "headline": "Chinese experts installed machinery at Iranian factory run by US-sanctioned aerospace firm, sources say",
+        "url": "https://www.brecorder.com/news/40452614/chinese-experts-installed-machinery-at-iranian-factory-run-by-us-sanctioned-aerospace-firm-sources-say",
+        "discoveredAt": "2026-12-08T12:25:07+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "China stocks slip as tech shares drag; Fed, CEWC in focus",
-        "url": "https://www.brecorder.com/news/40452423/china-stocks-slip-as-tech-shares-drag-fed-cewc-in-focus",
-        "discoveredAt": "2026-12-07T11:08:56+05:00",
+        "headline": "Renault India hikes vehicle prices by up to 3.5%",
+        "url": "https://www.brecorder.com/news/40452612/renault-india-hikes-vehicle-prices-by-up-to-35",
+        "discoveredAt": "2026-12-08T12:17:10+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Economists lift India peak rate forecasts after RBI's jumbo hike",
-        "url": "https://www.brecorder.com/news/40452422/economists-lift-india-peak-rate-forecasts-after-rbis-jumbo-hike",
-        "discoveredAt": "2026-12-07T11:06:16+05:00",
+        "headline": "South African rand treads water as focus turns to Fed decision",
+        "url": "https://www.brecorder.com/news/40452611/south-african-rand-treads-water-as-focus-turns-to-fed-decision",
+        "discoveredAt": "2026-12-08T12:14:10+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Colgate Pakistan gets CCP nod to buy P&amp;G's Port Qasim plant",
-        "url": "https://www.brecorder.com/news/40452421/colgate-pakistan-gets-ccp-nod-to-buy-pampgs-port-qasim-plant",
-        "discoveredAt": "2026-12-07T11:04:01+05:00",
+        "headline": "UN Security Council condemns Reko Diq terrorist attack",
+        "url": "https://www.brecorder.com/news/40452608/un-security-council-condemns-reko-diq-terrorist-attack",
+        "discoveredAt": "2026-12-08T12:03:12+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "India bonds steady as traders await Fed decision",
-        "url": "https://www.brecorder.com/news/40452420/india-bonds-steady-as-traders-await-fed-decision",
-        "discoveredAt": "2026-12-07T11:02:51+05:00",
+        "headline": "Australia dollar hits one-year low as market brings forward rate cuts",
+        "url": "https://www.brecorder.com/news/40452610/australia-dollar-hits-one-year-low-as-market-brings-forward-rate-cuts",
+        "discoveredAt": "2026-12-08T12:06:08+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Palm slips for third day on stock worries, weak exports",
-        "url": "https://www.brecorder.com/news/40452419/palm-slips-for-third-day-on-stock-worries-weak-exports",
-        "discoveredAt": "2026-12-07T11:00:07+05:00",
+        "headline": "Australian shares pare losses after RBA holds rates at near two-decade high",
+        "url": "https://www.brecorder.com/news/40452609/australian-shares-pare-losses-after-rba-holds-rates-at-near-two-decade-high",
+        "discoveredAt": "2026-12-08T12:04:16+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "India's cotton imports set to hit record as El Niño slashes output",
-        "url": "https://www.brecorder.com/news/40452418/indias-cotton-imports-set-to-hit-record-as-el-nino-slashes-output",
-        "discoveredAt": "2026-12-07T10:50:19+05:00",
+        "headline": "South Korea shares rise on dip-buying",
+        "url": "https://www.brecorder.com/news/40452607/south-korea-shares-rise-on-dip-buying",
+        "discoveredAt": "2026-12-08T12:01:58+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Pakistan’s Systems Ltd to buy 49% in Visionet spin-off",
-        "url": "https://www.brecorder.com/news/40452417/pakistans-systems-ltd-to-buy-49-in-visionet-spin-off",
-        "discoveredAt": "2026-12-07T10:33:45+05:00",
+        "headline": "China's yuan eases ahead of Fed decision, shrugs off record trade surplus",
+        "url": "https://www.brecorder.com/news/40452606/chinas-yuan-eases-ahead-of-fed-decision-shrugs-off-record-trade-surplus",
+        "discoveredAt": "2026-12-08T12:00:07+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "PSX: intense selling engulfs bourse, KSE-100 down nearly 5,000 points as Reko Diq attack rattles investors",
-        "url": "https://www.brecorder.com/news/40452416/psx-intense-selling-engulfs-bourse-kse-100-down-nearly-5000-points-as-reko-diq-attack-rattles-investors",
-        "discoveredAt": "2026-12-07T09:39:25+05:00",
+        "headline": "China November iron ore imports post annual declines for a third month",
+        "url": "https://www.brecorder.com/news/40452605/china-november-iron-ore-imports-post-annual-declines-for-a-third-month",
+        "discoveredAt": "2026-12-08T11:58:36+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Malaysia sends more Myanmar nationals home as rights groups question deportations",
-        "url": "https://www.brecorder.com/news/40452415/malaysia-sends-more-myanmar-nationals-home-as-rights-groups-question-deportations",
-        "discoveredAt": "2026-12-07T09:02:20+05:00",
+        "headline": "West Indies great Walsh named Zimbabwe men's coach, Houghton takes women's job",
+        "url": "https://www.brecorder.com/news/40452602/west-indies-great-walsh-named-zimbabwe-mens-coach-houghton-takes-womens-job",
+        "discoveredAt": "2026-12-08T11:55:23+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Oyo parent PRISM seeks $2.5 billion valuation in India IPO",
-        "url": "https://www.brecorder.com/news/40452414/oyo-parent-prism-seeks-25-billion-valuation-in-india-ipo",
-        "discoveredAt": "2026-12-07T08:31:34+05:00",
+        "headline": "Russia hits mining facility in Ukraine's Kryvyi Rih, defence ministry says",
+        "url": "https://www.brecorder.com/news/40452601/russia-hits-mining-facility-in-ukraines-kryvyi-rih-defence-ministry-says",
+        "discoveredAt": "2026-12-08T11:51:52+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Australia's Woolworths says customer data sample published online after cyber attack",
-        "url": "https://www.brecorder.com/news/40452413/australias-woolworths-says-customer-data-sample-published-online-after-cyber-attack",
-        "discoveredAt": "2026-12-07T08:28:18+05:00",
+        "headline": "Indian rupee draws support from lower oil, softer dollar; traders track inflows",
+        "url": "https://www.brecorder.com/news/40452599/indian-rupee-draws-support-from-lower-oil-softer-dollar-traders-track-inflows",
+        "discoveredAt": "2026-12-08T11:46:50+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "FBI investigating Alice Huang for foreign agent violations, CBS News reports",
-        "url": "https://www.brecorder.com/news/40452412/fbi-investigating-alice-huang-for-foreign-agent-violations-cbs-news-reports",
-        "discoveredAt": "2026-12-07T08:23:17+05:00",
+        "headline": "China stocks climb on Politburo stability pledge, record trade surplus",
+        "url": "https://www.brecorder.com/news/40452598/china-stocks-climb-on-politburo-stability-pledge-record-trade-surplus",
+        "discoveredAt": "2026-12-08T11:45:29+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DUPLICATE_DISCOVERY_ARTICLE"
       },
       {
-        "headline": "Oyo parent PRISM seeks $2.5 billion valuation in India IPO",
-        "url": "https://www.brecorder.com/news/40452414/oyo-parent-prism-seeks-25-billion-valuation-in-india-ipo",
-        "discoveredAt": "Mon, 07 Dec 2026 08:31:34 +0500",
+        "headline": "West Indies great Walsh named Zimbabwe men's coach, Houghton takes women's job",
+        "url": "https://www.brecorder.com/news/40452602/west-indies-great-walsh-named-zimbabwe-mens-coach-houghton-takes-womens-job",
+        "discoveredAt": "Tue, 08 Dec 2026 11:55:23 +0500",
         "discoverySource": "Business Recorder RSS",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Australia's Woolworths says customer data sample published online after cyber attack",
-        "url": "https://www.brecorder.com/news/40452413/australias-woolworths-says-customer-data-sample-published-online-after-cyber-attack",
-        "discoveredAt": "Mon, 07 Dec 2026 08:28:18 +0500",
+        "headline": "Russia hits mining facility in Ukraine's Kryvyi Rih, defence ministry says",
+        "url": "https://www.brecorder.com/news/40452601/russia-hits-mining-facility-in-ukraines-kryvyi-rih-defence-ministry-says",
+        "discoveredAt": "Tue, 08 Dec 2026 11:51:52 +0500",
         "discoverySource": "Business Recorder RSS",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "FBI investigating Alice Huang for foreign agent violations, CBS News reports",
-        "url": "https://www.brecorder.com/news/40452412/fbi-investigating-alice-huang-for-foreign-agent-violations-cbs-news-reports",
-        "discoveredAt": "Mon, 07 Dec 2026 08:23:17 +0500",
+        "headline": "Indian rupee draws support from lower oil, softer dollar; traders track inflows",
+        "url": "https://www.brecorder.com/news/40452599/indian-rupee-draws-support-from-lower-oil-softer-dollar-traders-track-inflows",
+        "discoveredAt": "Tue, 08 Dec 2026 11:46:50 +0500",
         "discoverySource": "Business Recorder RSS",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Bloomberg TV",
-        "url": "https://www.brecorder.com/news/40413821/bloomberg-tv",
-        "discoveredAt": "2026-12-07T11:00:04+05:00",
-        "discoverySource": "Business Recorder news sitemap",
+        "headline": "China stocks climb on Politburo stability pledge, record trade surplus",
+        "url": "https://www.brecorder.com/news/40452598/china-stocks-climb-on-politburo-stability-pledge-record-trade-surplus",
+        "discoveredAt": "Tue, 08 Dec 2026 11:45:29 +0500",
+        "discoverySource": "Business Recorder RSS",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Gold price per tola gains Rs14,500 in Pakistan",
-        "url": "https://www.brecorder.com/news/40452203/gold-price-per-tola-gains-rs14500-in-pakistan",
-        "discoveredAt": "2026-12-05T13:26:33+05:00",
+        "headline": "Palm hits over 9-month low on weak rival Dalian, crude",
+        "url": "https://www.brecorder.com/news/40452627/palm-hits-over-9-month-low-on-weak-rival-dalian-crude",
+        "discoveredAt": "2026-12-08T16:00:20+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Standard Chartered suspends digital banking across Asia, Africa over security measures",
-        "url": "https://www.brecorder.com/news/40452321/standard-chartered-suspends-digital-banking-across-asia-africa-over-security-measures",
-        "discoveredAt": "2026-12-06T21:50:43+05:00",
+        "headline": "Pakistan prices inaugural rupee-denominated international bond",
+        "url": "https://www.brecorder.com/news/40452584/pakistan-prices-inaugural-rupee-denominated-international-bond",
+        "discoveredAt": "2026-12-08T10:30:49+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "South Korea says intelligence-sharing restrictions with US have eased, News1 reports",
-        "url": "https://www.brecorder.com/news/40452410/south-korea-says-intelligence-sharing-restrictions-with-us-have-eased-news1-reports",
-        "discoveredAt": "2026-12-07T08:14:11+05:00",
+        "headline": "Aussie dollar near one-year low after RBA hold, Fed looms",
+        "url": "https://www.brecorder.com/news/40452597/aussie-dollar-near-one-year-low-after-rba-hold-fed-looms",
+        "discoveredAt": "2026-12-08T11:43:51+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Carney plans to attend Modi rally in Toronto, sources say",
-        "url": "https://www.brecorder.com/news/40452409/carney-plans-to-attend-modi-rally-in-toronto-sources-say",
-        "discoveredAt": "2026-12-07T08:11:37+05:00",
+        "headline": "Gold holds steady as markets await Fed decision",
+        "url": "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision",
+        "discoveredAt": "2026-12-08T11:41:20+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Honda shares rise 2.9% after report Shikama to become president",
-        "url": "https://www.brecorder.com/news/40452408/honda-shares-rise-29-after-report-shikama-to-become-president",
-        "discoveredAt": "2026-12-07T08:07:05+05:00",
+        "headline": "Lionel Messi says he must take future 'year by year' as he seeks to rediscover joy",
+        "url": "https://www.brecorder.com/news/40452595/lionel-messi-says-he-must-take-future-year-by-year-as-he-seeks-to-rediscover-joy",
+        "discoveredAt": "2026-12-08T11:39:48+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
-        "url": "https://www.brecorder.com/news/40452407/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption",
-        "discoveredAt": "2026-12-07T08:04:00+05:00",
+        "headline": "Japan's Nikkei falls as tech shares track US peer weakness",
+        "url": "https://www.brecorder.com/news/40452594/japans-nikkei-falls-as-tech-shares-track-us-peer-weakness",
+        "discoveredAt": "2026-12-08T11:37:41+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Wall Street: Round-the-clock trading looms, bringing headaches and opportunities",
-        "url": "https://www.brecorder.com/news/40452404/wall-street-round-the-clock-trading-looms-bringing-headaches-and-opportunities",
-        "discoveredAt": "2026-12-07T07:57:39+05:00",
+        "headline": "Asian shares edge higher as AI concerns weigh; oil, Aussie dollar fall",
+        "url": "https://www.brecorder.com/news/40452593/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall",
+        "discoveredAt": "2026-12-08T11:36:22+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Indian shares set to open higher after policy day gains; Fed in focus",
-        "url": "https://www.brecorder.com/news/40452405/indian-shares-set-to-open-higher-after-policy-day-gains-fed-in-focus",
-        "discoveredAt": "2026-12-07T07:54:46+05:00",
+        "headline": "Australia's central bank holds rates, policy to stay restrictive",
+        "url": "https://www.brecorder.com/news/40452592/australias-central-bank-holds-rates-policy-to-stay-restrictive",
+        "discoveredAt": "2026-12-08T11:35:12+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Asia shares edge down, with wary eye on Nvidia",
-        "url": "https://www.brecorder.com/news/40452403/asia-shares-edge-down-with-wary-eye-on-nvidia",
-        "discoveredAt": "2026-12-07T07:51:58+05:00",
+        "headline": "Thai baht/US dollar stronger on Tuesday",
+        "url": "https://www.brecorder.com/news/40452591/thai-bahtus-dollar-stronger-on-tuesday",
+        "discoveredAt": "2026-12-08T11:33:33+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Dollar stands tall as traders turn to the Fed",
-        "url": "https://www.brecorder.com/news/40452402/dollar-stands-tall-as-traders-turn-to-the-fed",
-        "discoveredAt": "2026-12-07T07:48:10+05:00",
+        "headline": "Zelenskiy to visit Finland for summit on Ukraine's civilian defence",
+        "url": "https://www.brecorder.com/news/40452590/zelenskiy-to-visit-finland-for-summit-on-ukraines-civilian-defence",
+        "discoveredAt": "2026-12-08T11:31:41+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Indian rupee to receive fresh support from weak US payrolls after RBI's hefty rate hike",
-        "url": "https://www.brecorder.com/news/40452401/indian-rupee-to-receive-fresh-support-from-weak-us-payrolls-after-rbis-hefty-rate-hike",
-        "discoveredAt": "2026-12-07T07:44:18+05:00",
+        "headline": "Palm slips for fourth session as rival Dalian, crude weigh",
+        "url": "https://www.brecorder.com/news/40452585/palm-slips-for-fourth-session-as-rival-dalian-crude-weigh",
+        "discoveredAt": "2026-12-08T11:13:35+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Gold retreats from over two-week high; Fed decision in focus",
-        "url": "https://www.brecorder.com/news/40452400/gold-retreats-from-over-two-week-high-fed-decision-in-focus",
-        "discoveredAt": "2026-12-07T07:41:02+05:00",
+        "headline": "Copper rallies on tight China supply",
+        "url": "https://www.brecorder.com/news/40452588/copper-rallies-on-tight-china-supply",
+        "discoveredAt": "2026-12-08T11:12:52+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "FATA Loya Jirga rejects new setup of tribal districts in the form of ARDC, DCC",
-        "url": "https://www.brecorder.com/news/40452333/fata-loya-jirga-rejects-new-setup-of-tribal-districts-in-the-form-of-ardc-dcc",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "Indian shares seen higher as oil slides; Fed in focus",
+        "url": "https://www.brecorder.com/news/40452587/indian-shares-seen-higher-as-oil-slides-fed-in-focus",
+        "discoveredAt": "2026-12-08T11:08:23+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "US, China and others condemn Reko Diq attack",
-        "url": "https://www.brecorder.com/news/40452374/us-china-and-others-condemn-reko-diq-attack",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Karachi food scientist-turned-entrepreneur striving to make affordable ‘healthy snacks’",
+        "url": "https://www.brecorder.com/news/40451126/karachi-food-scientist-turned-entrepreneur-striving-to-make-affordable-healthy-snacks",
+        "discoveredAt": "2026-12-08T11:03:44+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "The wells we will never drill",
-        "url": "https://www.brecorder.com/news/40452347/the-wells-we-will-never-drill",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "Wheat rises from 5-1/2-month lows as US dollar rally falters",
+        "url": "https://www.brecorder.com/news/40452586/wheat-rises-from-5-12-month-lows-as-us-dollar-rally-falters",
+        "discoveredAt": "2026-12-08T10:58:23+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Bitcoin experiences severe declines",
-        "url": "https://www.brecorder.com/news/40452348/bitcoin-experiences-severe-declines",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "Pakistan's HDI rises, inequality holds it back",
+        "url": "https://www.brecorder.com/news/40452511/pakistans-hdi-rises-inequality-holds-it-back",
+        "discoveredAt": "2026-12-08T05:12:15+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "‘US finally parts ways with Israel?’",
-        "url": "https://www.brecorder.com/news/40452351/us-finally-parts-ways-with-israel",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "PSX: buying returns at bourse, KSE-100 up over 900 points",
+        "url": "https://www.brecorder.com/news/40452582/psx-buying-returns-at-bourse-kse-100-up-over-900-points",
+        "discoveredAt": "2026-12-08T09:54:04+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "SBBWU, PPAF, SRSP join hands for women empowerment",
-        "url": "https://www.brecorder.com/news/40452399/sbbwu-ppaf-srsp-join-hands-for-women-empowerment",
-        "discoveredAt": "2026-12-07T06:28:14+05:00",
+        "headline": "Accenture fires Americas CEO over undisclosed employee relationship",
+        "url": "https://www.brecorder.com/news/40452479/accenture-fires-americas-ceo-over-undisclosed-employee-relationship",
+        "discoveredAt": "2026-12-08T01:10:33+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Minister visits site of Sialkot fire incident",
-        "url": "https://www.brecorder.com/news/40452397/minister-visits-site-of-sialkot-fire-incident",
-        "discoveredAt": "2026-12-07T06:21:43+05:00",
+        "headline": "‘Mineral Corridor’: From mineral wealth to shared prosperity—VII",
+        "url": "https://www.brecorder.com/news/40452503/mineral-corridor-from-mineral-wealth-to-shared-prosperity-vii",
+        "discoveredAt": "2026-12-08T05:12:15+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "HEC makes NSCT 2027 mandatory for all computing students",
-        "url": "https://www.brecorder.com/news/40452396/hec-makes-nsct-2027-mandatory-for-all-computing-students",
-        "discoveredAt": "2026-12-07T06:15:36+05:00",
+        "headline": "Reclaiming Islamic banking as an ethical system for all",
+        "url": "https://www.brecorder.com/news/40452514/reclaiming-islamic-banking-as-an-ethical-system-for-all",
+        "discoveredAt": "2026-12-08T05:12:15+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Bangladeshi father, son rescued: FIA busts human trafficking network",
-        "url": "https://www.brecorder.com/news/40452395/bangladeshi-father-son-rescued-fia-busts-human-trafficking-network",
-        "discoveredAt": "2026-12-07T06:11:22+05:00",
+        "headline": "From red scare to red carpet",
+        "url": "https://www.brecorder.com/news/40452512/from-red-scare-to-red-carpet",
+        "discoveredAt": "2026-12-08T05:12:15+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Sindh Culture Day: Demand of Ajrak, other cultural items surges",
-        "url": "https://www.brecorder.com/news/40452394/sindh-culture-day-demand-of-ajrak-other-cultural-items-surges",
-        "discoveredAt": "2026-12-07T06:08:34+05:00",
+        "headline": "Takeaways from Nvidia lawyer's testimony on China chip sales",
+        "url": "https://www.brecorder.com/news/40452581/takeaways-from-nvidia-lawyers-testimony-on-china-chip-sales",
+        "discoveredAt": "2026-12-08T07:34:47+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Advisor for audit, physical verification of official vehicles",
-        "url": "https://www.brecorder.com/news/40452393/advisor-for-audit-physical-verification-of-official-vehicles",
-        "discoveredAt": "2026-12-07T06:04:43+05:00",
+        "headline": "Airlink Communication Limited: performance and outlook",
+        "url": "https://www.brecorder.com/news/40452524/airlink-communication-limited-performance-and-outlook",
+        "discoveredAt": "2026-12-08T05:12:15+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Govt-notified prices: PAD ensuring availability of fertilisers",
-        "url": "https://www.brecorder.com/news/40452398/govt-notified-prices-pad-ensuring-availability-of-fertilisers",
-        "discoveredAt": "2026-12-07T05:53:27+05:00",
+        "headline": "Digital invoicing: Beyond tax compliance",
+        "url": "https://www.brecorder.com/news/40452523/digital-invoicing-beyond-tax-compliance",
+        "discoveredAt": "2026-12-08T05:12:15+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Interview with Richard Teng, co-CEO — Binance: ‘Pakistan is not a small economy’",
-        "url": "https://www.brecorder.com/news/40452363/interview-with-richard-teng-co-ceo-binance-pakistan-is-not-a-small-economy",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Tribunal dismisses defamation suit against National Grid",
+        "url": "https://www.brecorder.com/news/40452580/tribunal-dismisses-defamation-suit-against-national-grid",
+        "discoveredAt": "2026-12-08T06:59:13+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Debt-to-GDP ratio",
-        "url": "https://www.brecorder.com/news/40452354/debt-to-gdp-ratio",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "Visionet’s carved-out US business: Systems Ltd mulling over 49pc investment",
+        "url": "https://www.brecorder.com/news/40452579/visionets-carved-out-us-business-systems-ltd-mulling-over-49pc-investment",
+        "discoveredAt": "2026-12-08T06:55:53+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Pakistan is de-industrialising before it grows rich",
-        "url": "https://www.brecorder.com/news/40452355/pakistan-is-de-industrialising-before-it-grows-rich",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "Terrorism eradication: Speaker NA underscores need for global strategy",
+        "url": "https://www.brecorder.com/news/40452578/terrorism-eradication-speaker-na-underscores-need-for-global-strategy",
+        "discoveredAt": "2026-12-08T06:54:48+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Electoral overhaul",
-        "url": "https://www.brecorder.com/news/40452353/electoral-overhaul",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "Senate body accepts apology of federal minister Aleem",
+        "url": "https://www.brecorder.com/news/40452577/senate-body-accepts-apology-of-federal-minister-aleem",
+        "discoveredAt": "2026-12-08T06:53:06+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Getting trade liberalisation right",
-        "url": "https://www.brecorder.com/news/40452352/getting-trade-liberalisation-right",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "Digital@UNGA Awards 2026: PSCA’s ‘Mera Pyara’ among global finalists",
+        "url": "https://www.brecorder.com/news/40452576/digital-at-unga-awards-2026-pscas-mera-pyara-among-global-finalists",
+        "discoveredAt": "2026-12-08T06:50:35+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Riyadh’s Faisaliah Tower struck by drone in Houthi attack",
-        "url": "https://www.brecorder.com/news/40452373/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "PLIC achieves prestigious AA (IFS) rating from PACRA",
+        "url": "https://www.brecorder.com/news/40452575/plic-achieves-prestigious-aa-ifs-rating-from-pacra",
+        "discoveredAt": "2026-12-08T06:49:39+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Govt approves FERA amendments, rejects proposal to double jail term",
-        "url": "https://www.brecorder.com/news/40452378/govt-approves-fera-amendments-rejects-proposal-to-double-jail-term",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "PHMA seeks lower ERF rate to boost exports",
+        "url": "https://www.brecorder.com/news/40452574/phma-seeks-lower-erf-rate-to-boost-exports",
+        "discoveredAt": "2026-12-08T06:45:18+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "SNGPL clarification",
-        "url": "https://www.brecorder.com/news/40452342/sngpl-clarification",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "PDMA issues alert as rains, snowfall forecast",
+        "url": "https://www.brecorder.com/news/40452573/pdma-issues-alert-as-rains-snowfall-forecast",
+        "discoveredAt": "2026-12-08T06:43:35+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Wall Street Week Ahead: Fed interest rate outlook set to test US stock market’s rebound",
-        "url": "https://www.brecorder.com/news/40452392/wall-street-week-ahead-fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "NJPMC reaffirms commitment to gender-responsive justice; approves WFCs establishment",
+        "url": "https://www.brecorder.com/news/40452572/njpmc-reaffirms-commitment-to-gender-responsive-justice-approves-wfcs-establishment",
+        "discoveredAt": "2026-12-08T06:42:24+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Sterling heads for steepest weekly loss against dollar",
-        "url": "https://www.brecorder.com/news/40452391/sterling-heads-for-steepest-weekly-loss-against-dollar",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "IPO-Pak, SMCC agree to protect IPRs online",
+        "url": "https://www.brecorder.com/news/40452571/ipo-pak-smcc-agree-to-protect-iprs-online",
+        "discoveredAt": "2026-12-08T06:40:14+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "US Treasury yields fall as tech stocks tumble",
-        "url": "https://www.brecorder.com/news/40452390/us-treasury-yields-fall-as-tech-stocks-tumble",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Governor seeks promotion of bilateral ties with Italy",
+        "url": "https://www.brecorder.com/news/40452570/governor-seeks-promotion-of-bilateral-ties-with-italy",
+        "discoveredAt": "2026-12-08T06:38:42+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Canadian dollar notches weekly gain as jobs data supports rate hike bets",
-        "url": "https://www.brecorder.com/news/40452389/canadian-dollar-notches-weekly-gain-as-jobs-data-supports-rate-hike-bets",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Dr Ziauddin Ahmad Awards announced",
+        "url": "https://www.brecorder.com/news/40452569/dr-ziauddin-ahmad-awards-announced",
+        "discoveredAt": "2026-12-08T06:36:52+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout",
-        "url": "https://www.brecorder.com/news/40452388/ftse-100-scales-all-time-high-as-defensive-stocks-cushion-ai-led-global-tech-rout",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Cybersecurity hackathon enters regional qualifiers",
+        "url": "https://www.brecorder.com/news/40452568/cybersecurity-hackathon-enters-regional-qualifiers",
+        "discoveredAt": "2026-12-08T06:33:21+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Saudi-Houthi hostilities weigh on most Gulf markets",
-        "url": "https://www.brecorder.com/news/40452387/saudi-houthi-hostilities-weigh-on-most-gulf-markets",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Commuters deprived of relief from lower fuel prices",
+        "url": "https://www.brecorder.com/news/40452567/commuters-deprived-of-relief-from-lower-fuel-prices",
+        "discoveredAt": "2026-12-08T06:30:52+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Dar directs smooth export of surplus sugar",
-        "url": "https://www.brecorder.com/news/40452385/dar-directs-smooth-export-of-surplus-sugar",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "BMP seeks export-led economic strategy as trade deficit widens 22.14pc",
+        "url": "https://www.brecorder.com/news/40452566/bmp-seeks-export-led-economic-strategy-as-trade-deficit-widens-2214pc",
+        "discoveredAt": "2026-12-08T06:26:32+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "PSX futures spread widens",
-        "url": "https://www.brecorder.com/news/40452384/psx-futures-spread-widens",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "ATC indicts main accused in murder case of PAF Group Captain",
+        "url": "https://www.brecorder.com/news/40452565/atc-indicts-main-accused-in-murder-case-of-paf-group-captain",
+        "discoveredAt": "2026-12-08T06:24:33+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "PSX witnesses broad-based selling",
-        "url": "https://www.brecorder.com/news/40452383/psx-witnesses-broad-based-selling",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Annual medical conference ‘PGMI-AMCON 26’ on 10th",
+        "url": "https://www.brecorder.com/news/40452564/annual-medical-conference-pgmi-amcon-26-on-10th",
+        "discoveredAt": "2026-12-08T06:21:32+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Fed expected to raise rates as inflation bites",
-        "url": "https://www.brecorder.com/news/40452382/fed-expected-to-raise-rates-as-inflation-bites",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Energy and gas sectors in KP: ‘All formalities should be fulfilled for protection of rights’",
+        "url": "https://www.brecorder.com/news/40452563/energy-and-gas-sectors-in-kp-all-formalities-should-be-fulfilled-for-protection-of-rights",
+        "discoveredAt": "2026-12-08T06:19:16+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Germany calls for close cooperation to defuse global conflicts",
-        "url": "https://www.brecorder.com/news/40452381/germany-calls-for-close-cooperation-to-defuse-global-conflicts",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "US natgas slides over 2pc on rising output",
+        "url": "https://www.brecorder.com/news/40452562/us-natgas-slides-over-2pc-on-rising-output",
+        "discoveredAt": "2026-12-08T06:16:28+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Provinces urged to pass lower wheat release prices on to consumers",
-        "url": "https://www.brecorder.com/news/40452380/provinces-urged-to-pass-lower-wheat-release-prices-on-to-consumers",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Wheat slips towards multi-month lows on ample supply",
+        "url": "https://www.brecorder.com/news/40452561/wheat-slips-towards-multi-month-lows-on-ample-supply",
+        "discoveredAt": "2026-12-08T06:15:47+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Wheat, flour prices: PM directs govts to ensure price stability",
-        "url": "https://www.brecorder.com/news/40452379/wheat-flour-prices-pm-directs-govts-to-ensure-price-stability",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Iron ore falls as hot metal output nears nine-month low",
+        "url": "https://www.brecorder.com/news/40452559/iron-ore-falls-as-hot-metal-output-nears-nine-month-low",
+        "discoveredAt": "2026-12-08T06:12:51+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Coal-based power plants: KATI raises questions over under-utilisation",
-        "url": "https://www.brecorder.com/news/40452377/coal-based-power-plants-kati-raises-questions-over-under-utilisation",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "PMEX daily trading report",
+        "url": "https://www.brecorder.com/news/40452557/pmex-daily-trading-report",
+        "discoveredAt": "2026-12-08T06:12:19+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "‘Fitna-al-Hindustan’: PM says targeting foreigners exposes true intentions",
-        "url": "https://www.brecorder.com/news/40452376/fitna-al-hindustan-pm-says-targeting-foreigners-exposes-true-intentions",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Japan rubber futures rise to five-week high on tight supply",
+        "url": "https://www.brecorder.com/news/40452556/japan-rubber-futures-rise-to-five-week-high-on-tight-supply",
+        "discoveredAt": "2026-12-08T06:10:28+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Naqvi says RAW orchestrated attack",
-        "url": "https://www.brecorder.com/news/40452375/naqvi-says-raw-orchestrated-attack",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Cotton spot rates",
+        "url": "https://www.brecorder.com/news/40452554/cotton-spot-rates",
+        "discoveredAt": "2026-12-08T06:09:25+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "PHC issues notices to FBR in response to plea of tobacco co",
-        "url": "https://www.brecorder.com/news/40452372/phc-issues-notices-to-fbr-in-response-to-plea-of-tobacco-co",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Cotton market remained firm with moderate volume",
+        "url": "https://www.brecorder.com/news/40452553/cotton-market-remained-firm-with-moderate-volume",
+        "discoveredAt": "2026-12-08T06:08:46+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Rawalakot administration acknowledges end to ‘dharna’",
-        "url": "https://www.brecorder.com/news/40452371/rawalakot-administration-acknowledges-end-to-dharna",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Gold retreats from 2-week high",
+        "url": "https://www.brecorder.com/news/40452552/gold-retreats-from-2-week-high",
+        "discoveredAt": "2026-12-08T06:07:47+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Syria’s Aleppo to draw up to 500MW of power from Turkish grid",
-        "url": "https://www.brecorder.com/news/40452370/syrias-aleppo-to-draw-up-to-500mw-of-power-from-turkish-grid",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Dollar eases before likely Fed rate hike",
+        "url": "https://www.brecorder.com/news/40452551/dollar-eases-before-likely-fed-rate-hike",
+        "discoveredAt": "2026-12-08T06:06:18+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Eisenkot scrambles as deadline approaches on unseating Netanyahu",
-        "url": "https://www.brecorder.com/news/40452369/eisenkot-scrambles-as-deadline-approaches-on-unseating-netanyahu",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Taiwan, South Korea lead Asia stocks lower",
+        "url": "https://www.brecorder.com/news/40452550/taiwan-south-korea-lead-asia-stocks-lower",
+        "discoveredAt": "2026-12-08T06:05:50+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Mercedes, unions strike cost-cutting deal to avert plant closures",
-        "url": "https://www.brecorder.com/news/40452368/mercedes-unions-strike-cost-cutting-deal-to-avert-plant-closures",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Wall Street drops as AI growth worries mount",
+        "url": "https://www.brecorder.com/news/40452549/wall-street-drops-as-ai-growth-worries-mount",
+        "discoveredAt": "2026-12-08T06:05:17+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "PAA unveils nationwide infrastructure uplift report",
-        "url": "https://www.brecorder.com/news/40452367/paa-unveils-nationwide-infrastructure-uplift-report",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Japan’s Nikkei falls for second day on AI concerns",
+        "url": "https://www.brecorder.com/news/40452548/japans-nikkei-falls-for-second-day-on-ai-concerns",
+        "discoveredAt": "2026-12-08T06:04:35+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Iran says women can have motorbike licences, must wear hijabs",
-        "url": "https://www.brecorder.com/news/40452366/iran-says-women-can-have-motorbike-licences-must-wear-hijabs",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Man slaps French billionaire Bolloré before Togo port graft trial",
+        "url": "https://www.brecorder.com/news/40452526/man-slaps-french-billionaire-bollore-before-togo-port-graft-trial",
+        "discoveredAt": "2026-12-08T05:12:15+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "The Rupee: Marginal gains",
-        "url": "https://www.brecorder.com/news/40452365/the-rupee-marginal-gains",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Xi–Putin–Trump summit",
+        "url": "https://www.brecorder.com/news/40452510/xi-putin-trump-summit",
+        "discoveredAt": "2026-12-08T05:12:15+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "PM briefs Nawaz about recent visits to Russia, Iran",
-        "url": "https://www.brecorder.com/news/40452364/pm-briefs-nawaz-about-recent-visits-to-russia-iran",
-        "discoveredAt": "2026-12-07T04:43:28+05:00",
+        "headline": "Attack on Reko Diq project: PM visits HCs of Australia, South Africa to offer condolences",
+        "url": "https://www.brecorder.com/news/40452533/attack-on-reko-diq-project-pm-visits-hcs-of-australia-south-africa-to-offer-condolences",
+        "discoveredAt": "2026-12-08T05:12:15+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "School Meal Programme for 10,000 students launched in Peshawar",
-        "url": "https://www.brecorder.com/news/40452361/school-meal-programme-for-10000-students-launched-in-peshawar",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "Activities at Port Qasim",
+        "url": "https://www.brecorder.com/news/40452558/activities-at-port-qasim",
+        "discoveredAt": "2026-12-08T05:12:16+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Accord signed to promote AI-based student assessment in Pakistan",
-        "url": "https://www.brecorder.com/news/40452360/accord-signed-to-promote-ai-based-student-assessment-in-pakistan",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "11 MFBs, one digital bank serving over 12m borrowers: Aurangzeb",
+        "url": "https://www.brecorder.com/news/40452546/11-mfbs-one-digital-bank-serving-over-12m-borrowers-aurangzeb",
+        "discoveredAt": "2026-12-08T05:12:16+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "PTI to contest LG polls in 21 districts of Punjab",
-        "url": "https://www.brecorder.com/news/40452359/pti-to-contest-lg-polls-in-21-districts-of-punjab",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "Reko Diq attack sparks panic selling on PSX",
+        "url": "https://www.brecorder.com/news/40452545/reko-diq-attack-sparks-panic-selling-on-psx",
+        "discoveredAt": "2026-12-08T05:12:16+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "PM greets people of Sindh on Culture Day",
-        "url": "https://www.brecorder.com/news/40452358/pm-greets-people-of-sindh-on-culture-day",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "Illicit cigarettes drain Rs1.09trn FED in 5 years",
+        "url": "https://www.brecorder.com/news/40452544/illicit-cigarettes-drain-rs109trn-fed-in-5-years",
+        "discoveredAt": "2026-12-08T05:12:16+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Parliament’s joint session tomorrow",
-        "url": "https://www.brecorder.com/news/40452357/parliaments-joint-session-tomorrow",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "FBR estimates tax gap worth Rs624bn in FY2025-26",
+        "url": "https://www.brecorder.com/news/40452543/fbr-estimates-tax-gap-worth-rs624bn-in-fy2025-26",
+        "discoveredAt": "2026-12-08T05:12:16+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Refusal to serve in Balochistan could cost police officers their jobs: Naqvi",
-        "url": "https://www.brecorder.com/news/40452356/refusal-to-serve-in-balochistan-could-cost-police-officers-their-jobs-naqvi",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "LPG cargo: SLL does not have enough cash to cover bank payment",
+        "url": "https://www.brecorder.com/news/40452542/lpg-cargo-sll-does-not-have-enough-cash-to-cover-bank-payment",
+        "discoveredAt": "2026-12-08T05:12:16+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "BISP office inaugurated at Peshawar",
-        "url": "https://www.brecorder.com/news/40452350/bisp-office-inaugurated-at-peshawar",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "MoC informs NA panel: Target to boost exports faces stiff challenges",
+        "url": "https://www.brecorder.com/news/40452541/moc-informs-na-panel-target-to-boost-exports-faces-stiff-challenges",
+        "discoveredAt": "2026-12-08T05:12:16+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "Sindh governor speaks about importance of studying Pakistan’s history",
-        "url": "https://www.brecorder.com/news/40452349/sindh-governor-speaks-about-importance-of-studying-pakistans-history",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "Iran conflict lifts US household costs to USD2,340: Moody’s",
+        "url": "https://www.brecorder.com/news/40452540/iran-conflict-lifts-us-household-costs-to-usd2340-moodys",
+        "discoveredAt": "2026-12-08T05:12:16+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       },
       {
-        "headline": "RPO reviews security arrangements for District Bar elections",
-        "url": "https://www.brecorder.com/news/40452346/rpo-reviews-security-arrangements-for-district-bar-elections",
-        "discoveredAt": "2026-12-07T04:43:27+05:00",
+        "headline": "Major water supply, sanitation and hydropower projects: ECNEC approves revised uplift plans",
+        "url": "https://www.brecorder.com/news/40452539/major-water-supply-sanitation-and-hydropower-projects-ecnec-approves-revised-uplift-plans",
+        "discoveredAt": "2026-12-08T05:12:16+05:00",
         "discoverySource": "Business Recorder news sitemap",
         "reason": "DISCOVERY_CANDIDATE_LIMIT"
       }
@@ -1309,108 +1526,132 @@
       {
         "url": "https://www.eia.gov/todayinenergy/prices.php",
         "status": "OK",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
-        "bodySha256": "1d0b6928088a8ee642107a0265bccb4e60da15b8d355af220c7a9cba4fa00930",
-        "bytes": 74429
+        "checkedAt": "2026-12-08T11:02:07.075Z",
+        "bodySha256": "2c67af8b31a3102f8de47672df41af84113c2907edbdcba3dab8c9cdabb44b84",
+        "bytes": 74380
       },
       {
         "url": "https://ir.eia.gov/wpsr/psw00.json",
         "status": "OK",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "bodySha256": "93ff31b2f59d7bce9b2d2c8f65cf91d154d40d4b1816222db5f28b04290bcf6b",
         "bytes": 246856
       },
       {
         "url": "https://ir.eia.gov/wpsr/table1.csv",
         "status": "OK",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "bodySha256": "10f5094de0821d16e30d0e10a5328cb22f3cd0aa5cb20eeea277b60064daffdc",
         "bytes": 6626
       },
       {
         "url": "https://ir.eia.gov/wpsr/table2.csv",
         "status": "OK",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "bodySha256": "ecda483baf1e76cbacbffd1453d88bca65ec61e1d0085cf9378c4ce965a55faf",
         "bytes": 8445
       },
       {
         "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
         "status": "OK",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "bodySha256": "473f410616723e5211aa9f9de15599053777cd789fbd68e246fac792c0796e72",
         "bytes": 51672
       },
       {
         "url": "https://ir.eia.gov/wpsr/summary.txt",
         "status": "OK",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "bodySha256": "2c513d127dc94bea3bcb1fd55663530f55f2af5088d2dd7c69d07529cc3ad724",
         "bytes": 1396
       },
       {
         "url": "https://www.eia.gov/petroleum/supply/weekly/",
         "status": "OK",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "bodySha256": "e5f2ae4f326000b4bef9511c804104043dce97c1717e4b3c343769c14aa863d3",
         "bytes": 90408
       },
       {
         "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU,DCOILWTICO,DDFUELNYH",
         "status": "OK",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "bodySha256": "86809f3aa42591cd9fb0d766c07ac268158e80c793b92beb305b1fa5513c704a",
         "bytes": 270437
       },
       {
         "url": "https://www.opec.org/press-releases.html",
         "status": "FAILED",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
         "reason": "HTTP_403"
       },
       {
         "url": "https://api.gdeltproject.org/api/v2/doc/doc",
         "status": "FAILED",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
-        "reason": "HTTP_429"
+        "checkedAt": "2026-12-08T11:02:07.075Z",
+        "reason": "FETCH_FAILED"
       },
       {
         "url": "https://www.brecorder.com/feeds/latest-news",
         "status": "OK",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
-        "bodySha256": "8d105f16be032dbc02aada4d1e93392db586b88377b37f7784967ca57617cbb1",
-        "bytes": 174757
+        "checkedAt": "2026-12-08T11:02:07.075Z",
+        "bodySha256": "c4ddef9e949942c780565815c3c09b12e96856fd6d6d1722121f444533c78098",
+        "bytes": 199559
       },
       {
         "url": "https://www.brecorder.com/feeds/sitemap",
         "status": "OK",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
-        "bodySha256": "dcb6a0fdf0de0922c2f075a84016c7e78a54a3ea17ddd128268d83105ba0a5f6",
-        "bytes": 50011
+        "checkedAt": "2026-12-08T11:02:07.075Z",
+        "bodySha256": "e9e2d3b78961c02eac58deb4396997c919d3d4d2a5ab0293096e430111d47b1a",
+        "bytes": 50237
       },
       {
-        "url": "https://www.brecorder.com/news/40452411/another-american-aircraft-brought-down-us-f-16-jet-near-strait-of-hormuz-us-military-says",
-        "status": "FAILED",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
-        "reason": "HTTP_403"
+        "url": "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk",
+        "status": "OK",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
+        "bodySha256": "d9823182a46d93c5555fd032b0def18f0a07921634ed733f78f2d17ad1b80442",
+        "bytes": 304995
       },
       {
-        "url": "https://www.brecorder.com/news/40452406/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks",
-        "status": "FAILED",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
-        "reason": "HTTP_403"
+        "url": "https://www.brecorder.com/news/40452603/chinas-november-crude-oil-imports-surge-back-to-prewar-levels",
+        "status": "OK",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
+        "bodySha256": "ed37347b29bbf229b1979f546462adf1ddea261329deb6358a1994982f8baa59",
+        "bytes": 293290
       },
       {
-        "url": "https://www.brecorder.com/news/40452362/oil-sales-a-fragile-recovery",
-        "status": "FAILED",
-        "checkedAt": "2026-12-07T08:38:36.773Z",
-        "reason": "HTTP_403"
+        "url": "https://www.brecorder.com/news/40452600/exxonmobil-to-divest-from-indonesias-cepu-oil-and-gas-block-upstream-regulator-says",
+        "status": "OK",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
+        "bodySha256": "1d9fd4c0dc489a2abfe12a93bdfed61d879d3498503c87bd650c459f09140a52",
+        "bytes": 296948
+      },
+      {
+        "url": "https://www.brecorder.com/news/40452583/indian-bonds-rally-alongside-treasuries-as-oil-slips",
+        "status": "OK",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
+        "bodySha256": "bb0ac1ebf67c87fe6fb0363bd93c08ad1bee6d74a5ae842b07e3e1a76e247176",
+        "bytes": 290714
+      },
+      {
+        "url": "https://www.brecorder.com/news/40452560/tech-jitters-oil-and-fed-meeting-weigh-on-copper",
+        "status": "OK",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
+        "bodySha256": "9f8b998e2952a08094dc22db6feacc0de1373006bb673cb836633e241c445c51",
+        "bytes": 285958
+      },
+      {
+        "url": "https://www.brecorder.com/news/40452555/oil-slips-in-choppy-session-on-mixed-supply-outlook",
+        "status": "OK",
+        "checkedAt": "2026-12-08T11:02:07.075Z",
+        "bodySha256": "77617c0ceb52fe558df69cd01106b721991282451a42b703166f00b1cd9ea23b",
+        "bytes": 288494
       }
     ],
     "conflicts": [],
     "eventGroups": [
       {
-        "eventKey": "daily-spot-2026-12-03",
+        "eventKey": "daily-spot-2026-12-04",
         "evidenceIds": [
           "market-wti",
           "market-brent",
