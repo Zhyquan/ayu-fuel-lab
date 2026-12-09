@@ -4,13 +4,13 @@
   "probabilityType": "AI_SUBJECTIVE_ESTIMATE",
   "forecastHorizonDays": 7,
   "provider": "QWEN",
-  "generatedAt": "2026-12-08T11:02:31.294Z",
-  "validUntil": "2026-12-09T11:02:31.294Z",
-  "evidenceHash": "3f475168dc13a5d43729b43152d679df52e9179eaaf575356a628de87ea2d590",
+  "generatedAt": "2026-12-09T11:44:38.487Z",
+  "validUntil": "2026-12-10T11:44:38.487Z",
+  "evidenceHash": "c23dd434c61ba5f6811b6f76923b2f5548ad0710f2303fbb60e0cc463a787d5f",
   "probabilities": {
-    "DOWN": 65,
-    "FLAT": 20,
-    "UP": 15
+    "DOWN": 75,
+    "FLAT": 15,
+    "UP": 10
   },
   "primaryDirection": "DOWN",
   "mainReasons": [
@@ -21,18 +21,19 @@
     {
       "evidenceId": "eia-stocks",
       "text": "美国馏分油库存增加"
-    }
-  ],
-  "counterReasons": [
+    },
     {
-      "evidenceId": "market-wti",
-      "text": "WTI最新日度报价上涨"
+      "evidenceId": "br-40452702:s1-7677313dea7c",
+      "text": "经济担忧压制油价",
+      "documentId": "br-40452702",
+      "segmentId": "s1-7677313dea7c"
     }
   ],
+  "counterReasons": [],
   "signalAssessments": [
     {
       "evidenceId": "market-wti",
-      "impact": "UP",
+      "impact": "DOWN",
       "kind": "FACT",
       "strength": "MEDIUM"
     },
@@ -71,36 +72,36 @@
   "forecastContract": "CORE_FORECAST_V1",
   "newsAssessmentContract": "NEWS_ASSESSMENT_V2",
   "promptVersion": "qwen-forecast-core-v1-integer-1pct-direction-pools-v2-event-safe-v1",
-  "inputPackHash": "e6ad484d26b0e7862b5bdafb88b4b01f93023c78e77d6761d9436da06a5ee30e",
+  "inputPackHash": "4ec47a02c2ce3733b3d494ba6940ed2751b904ff3f5b7499141f32a73604bb9e",
   "coverageMode": "LIMITED",
   "newsAssessments": [
     {
-      "evidenceId": "br-40452589:s3-e5bb16c3b843",
+      "evidenceId": "br-40452702:s1-7677313dea7c",
       "impact": "DOWN",
       "kind": "FACT",
-      "title": "OPEC+维持产量配额至2027年",
-      "summary": "俄罗斯副总理诺瓦克表示，OPEC+将在2027年前保持当前的原油产量配额不变。",
+      "title": "经济担忧压制油价",
+      "summary": "周二油价维持在两周低点附近，因全球经济担忧抵消了中东冲突可能导致的供应中断担忧。",
       "strength": "MEDIUM",
-      "documentId": "br-40452589",
-      "segmentId": "s3-e5bb16c3b843",
-      "sourceUrl": "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk",
+      "documentId": "br-40452702",
+      "segmentId": "s1-7677313dea7c",
+      "sourceUrl": "https://www.brecorder.com/news/40452702/oil-prices-hold-near-2-week-low-as-economic-worries-weigh",
       "publisher": "Business Recorder",
       "originalSource": "Reuters",
-      "publishedAt": "2026-12-08T06:20:26.000Z"
+      "publishedAt": "2026-12-08T23:57:22.000Z"
     },
     {
-      "evidenceId": "br-40452555:s2-3643d2fa74e4",
+      "evidenceId": "br-40452779:s1-08d9a1404c8c",
       "impact": "DOWN",
       "kind": "FACT",
-      "title": "布伦特与WTI原油价格下跌",
-      "summary": "周一布伦特原油跌至91.13美元，WTI原油跌至82.42美元，供应前景复杂。",
+      "title": "海湾出口适应袭击",
+      "summary": "高盛指出，尽管有霍尔木兹海峡袭击事件，上月海湾石油出口仍达到2025年日均水平的88%。",
       "strength": "LOW",
-      "documentId": "br-40452555",
-      "segmentId": "s2-3643d2fa74e4",
-      "sourceUrl": "https://www.brecorder.com/news/40452555/oil-slips-in-choppy-session-on-mixed-supply-outlook",
+      "documentId": "br-40452779",
+      "segmentId": "s1-08d9a1404c8c",
+      "sourceUrl": "https://www.brecorder.com/news/40452779/gulf-oil-exports-adapting-to-shipping-attacks-says-goldman-sachs",
       "publisher": "Business Recorder",
       "originalSource": "Reuters",
-      "publishedAt": "2026-12-08T00:24:17.000Z"
+      "publishedAt": "2026-12-09T05:46:25.000Z"
     }
   ]
 }
